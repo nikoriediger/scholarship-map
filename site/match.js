@@ -16,7 +16,7 @@
     // hard requirements: any miss makes the programme "not eligible"
     if (!s.levels.includes(p.level)) bad("w_level_no", { level: p.level }); else add("w_level_ok", "y", 5);
     const nats = s.nationality || ["any"];
-    if (!(nats.includes("any") || nats.includes(p.nat) || (p.nat === "de" && nats.includes("eu")))) bad("w_nat_no", { req: nats.join("/") });
+    if (!(nats.includes("any") || nats.includes(p.nat) || (nats.includes("nonde") && p.nat !== "de") || (p.nat === "de" && nats.includes("eu")))) bad("w_nat_no", { req: nats.join("/") });
     const fields = s.fields || ["any"];
     if (fields.includes("any")) add("w_field_any", "y", 3);
     else if (fields.includes(p.field)) add("w_field_ok", "y", 12);

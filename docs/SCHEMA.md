@@ -9,7 +9,7 @@ One YAML file per scholarship in `data/scholarships/<id>.yml`. `scripts/build.py
 | `destination` | yes | `germany`, `abroad`, `europe` or `global` (where you study with it) |
 | `levels` | yes | Any of `bachelor`, `master`, `phd` |
 | `fields` | yes | `any` or a list of `business`, `health`, `stem`, `social`, `humanities`, `law`, `arts`, `other` |
-| `nationality` | yes | `any`, `de`, `eu`, `noneu` (list of allowed groups; `eu` includes German citizens) |
+| `nationality` | yes | `any`, `de`, `eu`, `noneu`, `nonde` (list of allowed groups; `eu` includes German citizens; `nonde` = any citizenship except German, e.g. DAAD programmes for foreign students) |
 | `min_grade` | no | Typical maximum German grade (1.0 best). With `grade_soft: true` it is informal, not a hard rule |
 | `min_semester` | no | Usually applicable from this semester |
 | `values` | no | What the selection committee values: `engagement`, `entrepreneurship`, `research`, `leadership`, `international`, `internship`, `sport`, `need` |

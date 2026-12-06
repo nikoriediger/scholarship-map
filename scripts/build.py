@@ -12,7 +12,7 @@ OUT = ROOT / "site" / "data" / "scholarships.json"
 
 LEVELS = {"bachelor", "master", "phd"}
 DEST = {"germany", "abroad", "europe", "global"}
-NAT = {"any", "de", "eu", "noneu"}
+NAT = {"any", "de", "eu", "noneu", "nonde"}  # nonde = any citizenship except German
 FIELDS = {"any", "business", "health", "stem", "social", "humanities", "law", "arts", "other"}
 VALUES = {"engagement", "entrepreneurship", "research", "leadership", "international", "internship", "sport", "need"}
 STATUS = {"verified", "unverified"}

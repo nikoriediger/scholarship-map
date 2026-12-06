@@ -17,6 +17,11 @@ test("hard requirements make a programme not eligible", () => {
   assert.equal(SM.evaluate(S({ state: "bavaria" }), P).ok, true);
   assert.equal(SM.evaluate(S({ max_semester: 2 }), P).ok, false);
 });
+test("nonde means any citizenship except German", () => {
+  assert.equal(SM.evaluate(S({ nationality: ["nonde"] }), P).ok, false);
+  assert.equal(SM.evaluate(S({ nationality: ["nonde"] }), { ...P, nat: "eu" }).ok, true);
+  assert.equal(SM.evaluate(S({ nationality: ["nonde"] }), { ...P, nat: "noneu" }).ok, true);
+});
 test("grade: hard limit excludes, soft guideline does not", () => {
   assert.equal(SM.evaluate(S({ min_grade: 1.0 }), P).ok, false);
   assert.equal(SM.evaluate(S({ min_grade: 1.0, grade_soft: true }), P).ok, true);
