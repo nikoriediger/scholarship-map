@@ -1,0 +1,25 @@
+id: swiss-government-excellence-scholarships
+name: Swiss Government Excellence Scholarships
+provider: Swiss State Secretariat for Education, Research and Innovation (SERI)
+destination: europe
+levels:
+- phd
+fields:
+- any
+nationality:
+- any
+values:
+- research
+- international
+need_based: false
+selectivity: 4
+amount: CHF 2,450 per month (research scholarships)
+summary: Research scholarships for early-career researchers with a Master's from 183 eligible countries,
+  plus art scholarships; applicants need a Swiss academic supervisor and be max. 35. Eligibility depends
+  on your country of citizenship; check the official page.
+url: https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html
+deadline: null
+deadline_note: 2027-28 round opens 20 Aug 2026; page says deadlines are published in Aug 2026, no date
+  stated for the next round.
+status: unverified
+last_checked: null

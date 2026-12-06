@@ -1,0 +1,27 @@
+id: jj-wb-graduate-scholarship
+name: Joint Japan/World Bank Graduate Scholarship Program
+provider: World Bank / Government of Japan
+destination: global
+levels:
+- master
+fields:
+- social
+- business
+- law
+- other
+nationality:
+- noneu
+values:
+- international
+- research
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Not stated on page
+summary: Scholarship for mid-career professionals from developing countries (and Japanese nationals) pursuing
+  graduate degrees in development-related fields.
+url: https://www.worldbank.org/en/programs/scholarships
+deadline: null
+deadline_note: Window dates not on page; see application guidelines
+status: unverified
+last_checked: null

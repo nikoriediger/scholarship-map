@@ -1,0 +1,28 @@
+id: commonwealth-masters-scholarships
+name: Commonwealth Master's Scholarships
+provider: Commonwealth Scholarship Commission in the UK (CSC)
+destination: europe
+levels:
+- master
+fields:
+- any
+nationality:
+- noneu
+min_grade: 2.3
+grade_soft: true
+values:
+- international
+- need
+need_based: true
+lang_req: en
+selectivity: 4
+amount: Full tuition fees, stipend GBP 1,712/month (GBP 2,000 London), return airfare and travel grant
+summary: Fully funded one-year taught UK Master's for citizens of eligible Commonwealth countries who
+  cannot afford UK study; applicants need at least a 2:1 and must apply through a national nominating
+  agency.
+url: https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/
+deadline: null
+deadline_note: 2027/28 CSC deadline was 20 Oct 2026 (closed); nominators set own dates and nominate by
+  Dec 2026; no date for next cycle.
+status: unverified
+last_checked: null

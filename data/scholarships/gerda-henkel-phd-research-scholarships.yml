@@ -1,0 +1,28 @@
+id: gerda-henkel-phd-research-scholarships
+name: Gerda Henkel Foundation Scholarships (PhD and research)
+provider: Gerda Henkel Stiftung
+destination: global
+levels:
+- phd
+fields:
+- humanities
+- social
+- law
+nationality:
+- any
+min_grade: 1.5
+grade_soft: false
+values:
+- research
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Monthly rates not stated on page
+summary: Scholarships for PhD students and postdocs in historical humanities and related fields (archaeology,
+  history, art history, history of law, plus special programmes). Open regardless of nationality; PhD
+  scholarship needs Master's grade of at least 1.5 and age limit around 27 at qualifying degree.
+url: https://www.gerda-henkel-stiftung.de/en/grants
+deadline: null
+deadline_note: No deadlines stated on page
+status: unverified
+last_checked: null

@@ -1,0 +1,24 @@
+id: holland-scholarship
+name: Holland Scholarship
+provider: Dutch Ministry of Education, Culture and Science with participating Dutch institutions
+destination: europe
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- noneu
+values:
+- international
+need_based: false
+selectivity: 2
+amount: EUR 5,000, one-time in the first year
+summary: For non-EEA students starting a full-time bachelor's or master's at a participating Dutch institution;
+  not a full tuition award and must not already hold a Dutch degree.
+url: https://www.studyinnl.org/finances/holland-scholarship
+deadline: null
+deadline_note: Application period for 2027-2028 is open per page but no closing date; each institution
+  sets its own deadline.
+status: unverified
+last_checked: null

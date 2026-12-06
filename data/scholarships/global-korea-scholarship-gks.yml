@@ -1,0 +1,30 @@
+id: global-korea-scholarship-gks
+name: Global Korea Scholarship (GKS)
+provider: Korean Government / NIIED
+destination: abroad
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+min_grade: 2.0
+grade_soft: true
+values:
+- international
+- research
+need_based: false
+selectivity: 4
+amount: 'Undergraduate: airfare, Korean language training, tuition and monthly allowance; graduate benefits
+  not listed on the opened page'
+summary: 'Korean government scholarship for non-Korean citizens: one year of Korean language training
+  followed by a bachelor (4-6 yrs), master (2 yrs) or doctoral (3 yrs) degree. Applicant and both parents
+  must be non-Korean citizens; GPA of at least 80% required.'
+url: https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1
+deadline: null
+deadline_note: 'Graduate: announcement Feb, applications Feb-March; undergraduate: applications September
+  (embassy track) or Sept-Nov (university track). No full dates or year on the page.'
+status: unverified
+last_checked: null

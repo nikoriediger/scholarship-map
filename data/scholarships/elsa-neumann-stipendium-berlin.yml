@@ -1,0 +1,23 @@
+id: elsa-neumann-stipendium-berlin
+name: Elsa-Neumann-Stipendium des Landes Berlin
+provider: State of Berlin (NaFoeG), administered by the Berlin universities
+destination: germany
+levels:
+- phd
+fields:
+- any
+nationality:
+- any
+values:
+- research
+need_based: false
+selectivity: 3
+amount: Not stated on the page; funded up to 36 months (full) or 12 months (completion)
+summary: Berlin state doctoral scholarship for doctoral researchers at the four Berlin universities with
+  far above average results and no other public funding for the project.
+url: https://www.fu-berlin.de/en/sites/drs/funding/nafoeg
+deadline: '2027-04-14'
+deadline_note: 'FU Berlin page: applications 10 Feb to 14 Apr 2027 (noon); results expected end of Feb
+  2027 as stated (likely 2028 results, inconsistency on page).'
+status: unverified
+last_checked: null

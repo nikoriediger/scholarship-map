@@ -1,0 +1,27 @@
+id: pearson-international-scholarship-toronto
+name: Lester B. Pearson International Scholarship
+provider: University of Toronto
+destination: abroad
+levels:
+- bachelor
+fields:
+- any
+nationality:
+- any
+values:
+- leadership
+- engagement
+- international
+need_based: false
+lang_req: en
+selectivity: 5
+amount: Tuition, books, incidental fees and full residence support for four years
+summary: Covers four years of undergraduate study at the University of Toronto for international students
+  who need a study permit. The student's high school must nominate them (one nominee per school); about
+  37 scholars are named each year.
+url: https://future.utoronto.ca/pearson/about/
+deadline: null
+deadline_note: '2026 round: school nomination 9 Oct 2026, scholarship application 6 Nov 2026 (for entry
+  Sept 2027). Next round dates not yet published.'
+status: verified
+last_checked: '2026-12-06'

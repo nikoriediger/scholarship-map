@@ -1,0 +1,26 @@
+id: embl-international-phd-programme
+name: EMBL International PhD Programme
+provider: EMBL
+destination: europe
+levels:
+- phd
+fields:
+- stem
+- health
+nationality:
+- any
+values:
+- research
+- international
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Not stated on page
+summary: Fully international PhD programme at EMBL sites in Europe, focused on biology with encouragement
+  for chemistry, physics, maths, CS and engineering applicants.
+url: https://www.embl.org/about/info/embl-international-phd-programme/
+deadline: null
+deadline_note: 'Page: next application round opens towards end of January; exact deadline on Application
+  page'
+status: unverified
+last_checked: null

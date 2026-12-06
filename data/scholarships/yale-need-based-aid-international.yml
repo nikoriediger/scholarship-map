@@ -1,0 +1,24 @@
+id: yale-need-based-aid-international
+name: Yale University Undergraduate Financial Aid (need-blind for international students)
+provider: Yale University
+destination: abroad
+levels:
+- bachelor
+fields:
+- any
+nationality:
+- any
+values:
+- need
+need_based: true
+lang_req: en
+selectivity: 5
+amount: Meets 100% of demonstrated need, scholarships without required loans
+summary: Admission is need-blind for all students worldwide and aid meets 100% of demonstrated need regardless
+  of citizenship or immigration status, without loans in initial offers. The CSS Profile is required.
+url: https://admissions.yale.edu/financial-aid
+deadline: null
+deadline_note: 'Financial aid documents: Early Action 1 Dec (international citizens), Regular Decision
+  15 Feb (page gives no year).'
+status: verified
+last_checked: '2026-12-06'

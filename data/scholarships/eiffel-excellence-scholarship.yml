@@ -1,0 +1,25 @@
+id: eiffel-excellence-scholarship
+name: Eiffel Excellence Scholarship Programme
+provider: French Ministry for Europe and Foreign Affairs / Campus France
+destination: europe
+levels:
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+values:
+- international
+need_based: false
+selectivity: 4
+amount: Not stated on page (see programme rules PDF)
+summary: French government programme for foreign students in Master's and PhD programmes; only French
+  higher education institutions can nominate applicants (age up to 29 for Master's, 35 for PhD). Eligibility
+  depends on your country of citizenship; check the official page.
+url: https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence
+deadline: '2027-01-06'
+deadline_note: Campus France deadline 6 Jan 2027 (inclusive), call opened Oct 2026; results from 12 Apr
+  2027. Institution submits the application, not the student.
+status: unverified
+last_checked: null

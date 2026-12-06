@@ -1,0 +1,25 @@
+id: kaad-scholarships
+name: KAAD Scholarships (Catholic Academic Exchange Service)
+provider: KAAD
+destination: germany
+levels:
+- master
+- phd
+fields:
+- any
+nationality:
+- noneu
+values:
+- engagement
+- international
+need_based: false
+lang_req: en
+selectivity: 3
+amount: Not stated on page
+summary: Postgraduate study and research scholarships in Germany for young professionals from Africa,
+  Asia, Middle East, Latin America and Eastern Europe; church commitment is valued.
+url: https://www.kaad.de/en/
+deadline: null
+deadline_note: No deadlines on homepage
+status: unverified
+last_checked: null

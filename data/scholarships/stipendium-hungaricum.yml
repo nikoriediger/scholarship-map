@@ -1,0 +1,26 @@
+id: stipendium-hungaricum
+name: Stipendium Hungaricum Scholarship Programme
+provider: Hungarian Government, coordinated by Tempus Public Foundation
+destination: europe
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+values:
+- international
+need_based: false
+lang_req: en
+selectivity: 3
+amount: Tuition fully covered, accommodation partly supported (monthly amounts not stated on page)
+summary: Hungarian government scholarship for international students in English-taught programmes in all
+  fields and degree levels at Hungarian universities. Eligibility depends on your country of citizenship;
+  check the official page.
+url: https://stipendiumhungaricum.hu/
+deadline: null
+deadline_note: Call for 2027/28 'will open soon', no date on page.
+status: unverified
+last_checked: null

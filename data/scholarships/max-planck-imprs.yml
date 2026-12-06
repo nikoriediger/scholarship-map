@@ -1,0 +1,27 @@
+id: max-planck-imprs
+name: International Max Planck Research Schools (IMPRS)
+provider: Max Planck Society
+destination: germany
+levels:
+- phd
+fields:
+- stem
+- social
+- humanities
+nationality:
+- any
+values:
+- research
+- international
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Not stated on page
+summary: 68 structured 3-year PhD programmes run by Max Planck Institutes with universities, in biology,
+  physics, chemistry, maths, CS, social sciences, humanities and earth sciences. Apply directly to the
+  chosen school.
+url: https://www.mpg.de/en/imprs
+deadline: null
+deadline_note: Deadlines set by each school
+status: unverified
+last_checked: null

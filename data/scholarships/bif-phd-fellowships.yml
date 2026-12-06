@@ -1,0 +1,24 @@
+id: bif-phd-fellowships
+name: Boehringer Ingelheim Fonds PhD Fellowships
+provider: Boehringer Ingelheim Fonds
+destination: europe
+levels:
+- phd
+fields:
+- health
+- stem
+nationality:
+- any
+values:
+- research
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Not stated on page (living expenses fellowship)
+summary: PhD fellowships in experimental basic biomedical research for European citizens (working in Europe
+  or overseas) and non-Europeans doing their PhD in Europe. Apply at start of the PhD.
+url: https://bifonds.de/fellowships-grants/phd-fellowships/who-can-apply-phd-fellowships.html
+deadline: null
+deadline_note: Deadlines 1 Feb, 1 Jun, 1 Oct each year (year not stated)
+status: unverified
+last_checked: null

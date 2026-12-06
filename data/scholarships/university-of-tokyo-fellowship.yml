@@ -1,0 +1,27 @@
+id: university-of-tokyo-fellowship
+name: University of Tokyo Special Scholarship for International Students (UTokyo Fellowship)
+provider: University of Tokyo
+destination: abroad
+levels:
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+values:
+- research
+- international
+need_based: false
+lang_req: en
+selectivity: 4
+amount: JPY 200,000 per month for the standard period of the graduate programme (up to one year for research
+  students)
+summary: Research grant for outstanding self-funded international students pursuing degrees at the University
+  of Tokyo. Applications go through the affiliated or prospective Graduate School.
+url: https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html
+deadline: null
+deadline_note: No dates on the page; see Application Guidelines and the Graduate School international
+  office.
+status: unverified
+last_checked: null

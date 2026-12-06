@@ -1,0 +1,26 @@
+id: reuters-institute-journalist-fellowship
+name: Reuters Institute Journalist Fellowship
+provider: Reuters Institute, University of Oxford
+destination: abroad
+levels:
+- master
+fields:
+- other
+- social
+nationality:
+- any
+values:
+- research
+- leadership
+- international
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Fees, GBP 2,000/month stipend, travel and visa costs
+summary: 3 or 6-month fellowship in Oxford for journalists with at least 5 years' experience, no nationality
+  restrictions; about 30 fellows per year.
+url: https://reutersinstitute.politics.ox.ac.uk/our-journalist-fellowship-programme
+deadline: null
+deadline_note: Page says applications reopen January 2027 (no date)
+status: unverified
+last_checked: null

@@ -1,0 +1,29 @@
+id: marshall-scholarship
+name: Marshall Scholarship
+provider: Marshall Aid Commemoration Commission
+destination: europe
+levels:
+- master
+- phd
+fields:
+- any
+nationality:
+- noneu
+min_grade: 1.3
+grade_soft: true
+values:
+- leadership
+- international
+- research
+need_based: false
+lang_req: en
+selectivity: 5
+amount: Funds 1-2 years of master's or up to 3 years of doctoral study at any UK university (amounts not
+  read)
+summary: For US citizens with a US bachelor's degree and GPA of at least 3.7 who want to study at any
+  UK university.
+url: https://www.marshallscholarship.org/apply/eligibility/
+deadline: null
+deadline_note: 2027 cycle closed; 2028 applications open summer 2027; no closing date stated.
+status: unverified
+last_checked: null

@@ -1,0 +1,28 @@
+id: hertie-school-full-scholarships
+name: Hertie School Full Scholarships (MPP, MIA, MDS)
+provider: Hertie School
+destination: germany
+levels:
+- master
+fields:
+- social
+- law
+- other
+nationality:
+- any
+values:
+- leadership
+- international
+- engagement
+need_based: false
+lang_req: en
+selectivity: 4
+amount: 100% of tuition fees (no living costs)
+summary: Named full-tuition scholarships (e.g. Climate Action, Digital Governance, Human Rights, African
+  Scholars, Helmut Kohl) for admitted students on public policy, international affairs and data science
+  masters in Berlin.
+url: https://hertie-school.org/en/study/funding/full-scholarships
+deadline: null
+deadline_note: 'Page: 1 Dec early bird; 15 Jan priority non-EU/EEA; 15 Feb priority EU/EEA (no year stated)'
+status: verified
+last_checked: '2026-12-06'

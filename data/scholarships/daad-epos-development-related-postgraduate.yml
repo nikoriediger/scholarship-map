@@ -1,0 +1,29 @@
+id: daad-epos-development-related-postgraduate
+name: DAAD Development-Related Postgraduate Courses (EPOS)
+provider: DAAD
+destination: germany
+levels:
+- master
+- phd
+fields:
+- any
+nationality:
+- noneu
+min_grade: 2.0
+grade_soft: true
+values:
+- international
+- engagement
+need_based: false
+selectivity: 3
+amount: EUR 992/month for graduates; EUR 1,300/month for doctoral candidates (EUR 1,400 from Feb 2026);
+  insurance, travel allowance, possible rent subsidy and family allowance
+summary: For graduates from developing and newly industrialised countries with at least 2 years of professional
+  experience, grades in the upper third, to attend listed postgraduate courses at German universities;
+  funding for 12 to 42 months.
+url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-stipendiendatenbank/?detail=50076777
+deadline: null
+deadline_note: No fixed date; deadline depends on the chosen course, a linked PDF lists 2027/2028 deadlines;
+  apply directly to the course.
+status: unverified
+last_checked: null

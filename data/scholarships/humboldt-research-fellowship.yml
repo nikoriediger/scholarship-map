@@ -1,0 +1,26 @@
+id: humboldt-research-fellowship
+name: Humboldt Research Fellowship
+provider: Alexander von Humboldt Foundation
+destination: germany
+levels:
+- phd
+fields:
+- any
+nationality:
+- noneu
+values:
+- research
+- international
+need_based: false
+lang_req: en
+selectivity: 3
+amount: EUR 3,000/month (postdocs), EUR 3,600/month (experienced researchers)
+summary: Fellowship for postdocs (doctorate within 4 years) and experienced researchers to conduct research
+  in Germany for 6-24 months, any discipline. Non-German nationals only (Germans only after >10 years
+  abroad).
+url: https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship
+deadline: null
+deadline_note: Call closed after reaching 800 applications; page says next call opens 15 March 2027 (no
+  closing date)
+status: verified
+last_checked: '2026-12-06'
