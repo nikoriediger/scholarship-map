@@ -9,7 +9,10 @@ css = (site / "style.css").read_text()
 js = (site / "app.js").read_text()
 data = (site / "data" / "scholarships.json").read_text()
 data = json.dumps(json.loads(data), ensure_ascii=False).replace("<", "\\u003c")
+import re
+html = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n?', "", html)  # inline bundle cannot use the strict CSP
 html = html.replace('<link rel="stylesheet" href="style.css">', f"<style>{css}</style>")
+html = html.replace('<script src="theme.js"></script>', "<script>" + (site / "theme.js").read_text() + "</script>")
 html = html.replace('<script src="app.js"></script>', f"<script>window.__DATA__={data};</script>\n<script>{js}</script>")
 out = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "dist" / "scholarship-map.html"
 out.parent.mkdir(parents=True, exist_ok=True)

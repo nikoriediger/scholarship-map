@@ -5,13 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scholarship Map</title>
 <meta name="description" content="Open-source scholarship finder for Germany and abroad. Enter your profile, get ranked matches and deadlines. Your data never leaves your browser.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.anthropic.com; base-uri 'none'; form-action 'none'">
+<script src="theme.js"></script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <div class="orb" aria-hidden="true"></div>
-  <div><h1>Scholarship Map</h1>
+  <div class="hgrow"><h1>Scholarship Map</h1>
   <div class="sub" id="sub">Open source. Germany first, plus international. Your profile never leaves your browser.</div></div>
+  <button id="themeBtn" class="btn small" type="button" aria-label="Switch light or dark mode"></button>
 </header>
 <main>
   <nav id="tabs"></nav>

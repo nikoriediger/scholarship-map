@@ -10,6 +10,16 @@ deadlines and a map of where you have the best chances.
 
 > Status: early. Most entries are still `unverified` and have no confirmed deadline. Always check the official page.
 
+## Application helper
+
+Every scholarship card has a **Start my application** button that opens a chat which drafts your application
+(fit check, checklist and timeline, motivation letter, interview prep). It never uses a project server or a shared key:
+
+1. **Open in Claude** hands your profile and the programme to your own Claude account (nothing to set up), or copy the prompt into any AI.
+2. **Chat in the page** with your own Anthropic API key. The key, your profile and any pasted CV text stay in your browser; messages go straight to api.anthropic.com.
+
+The helper is told to use only facts you give it, never to invent achievements, and to point you to the official page.
+
 ## Run locally
 
 ```bash
