@@ -62,7 +62,18 @@ function evaluate(s, p) {
 const allEvals = () => schols.map(s => evaluate(s, profile));
 
 /* ---------- storage ---------- */
-function load() { try { const v = JSON.parse(localStorage.getItem("sm-profile") || "null"); if (v) profile = { ...EMPTY, ...v }; } catch (e) { } }
+function load() {
+  // Import link: #profile=<base64url JSON>. The fragment never reaches a server; it is removed right after import.
+  try {
+    const m = location.hash.match(/^#profile=([A-Za-z0-9_-]+)/);
+    if (m) {
+      const b = m[1].replace(/-/g, "+").replace(/_/g, "/");
+      const v = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b), c => c.charCodeAt(0))));
+      localStorage.setItem("sm-profile", JSON.stringify({ ...EMPTY, ...v }));
+      history.replaceState(null, "", location.pathname + location.search);
+    }
+  } catch (e) { }
+  try { const v = JSON.parse(localStorage.getItem("sm-profile") || "null"); if (v) profile = { ...EMPTY, ...v }; } catch (e) { } }
 function save() { try { localStorage.setItem("sm-profile", JSON.stringify(profile)); } catch (e) { } }
 function setP(k, v, rerender) { profile[k] = v; save(); if (rerender) render(); }
 
