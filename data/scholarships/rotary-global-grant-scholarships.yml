@@ -1,0 +1,23 @@
+id: rotary-global-grant-scholarships
+name: Rotary Global Grant Scholarships
+provider: Rotary International / local districts
+destination: global
+levels:
+- master
+fields:
+- any
+nationality:
+- any
+values:
+- engagement
+- international
+- leadership
+selectivity: 3
+amount: Typically from about USD 30,000, depends on district (not confirmed)
+summary: Funding for graduate study abroad in Rotary's areas of focus (peace, health, economic development).
+  You apply through a local Rotary club or district that must sponsor you; not every district offers it.
+url: https://www.rotary.org/en/our-programs/scholarships
+deadline: null
+deadline_note: Rolling, set per district (3 to 6 months before studies start)
+status: unverified
+last_checked: null

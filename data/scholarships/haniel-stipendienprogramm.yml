@@ -1,0 +1,25 @@
+id: haniel-stipendienprogramm
+name: Haniel Stipendienprogramm (Studienstiftung)
+provider: Studienstiftung with Franz Haniel & Cie. / Haniel Stiftung
+destination: abroad
+levels:
+- master
+fields:
+- any
+nationality:
+- eu
+values:
+- entrepreneurship
+- leadership
+- international
+selectivity: 5
+amount: €2,300/month plus up to €10,000 tuition per year, €1,000 travel, €500 start-up
+summary: Funds a full-time business-related Master abroad (2 to 4 semesters) for students of any discipline
+  with interest in economics, for example through startups or work experience. Prepares for leadership
+  in family businesses, social enterprises or your own startup. Needs a finished Bachelor by funding start;
+  degree not older than 5 years.
+url: https://www.studienstiftung.de/haniel
+deadline: null
+deadline_note: Round for 2027/28 closed 15 Oct 2026; next round date not published
+status: verified
+last_checked: '2026-12-06'

@@ -1,0 +1,27 @@
+id: erasmus-trustfonds-rsm
+name: Erasmus Trustfonds Scholarship (RSM MSc)
+provider: Rotterdam School of Management, Erasmus University
+destination: europe
+levels:
+- master
+fields:
+- business
+nationality:
+- eu
+values:
+- leadership
+- need
+- international
+need_based: true
+lang_req: en
+selectivity: 4
+amount: Up to €17,500 for max. 12 months
+summary: For EEA-national students starting a full-time RSM MSc in 2027-28. Needs GMAT Focus 595 / GMAT
+  650 / GRE 325, a financial-need statement and a budget plan. Recipients act as RSM ambassadors about
+  8 hours a month.
+url: https://www.rsm.nl/education/scholarships/msc-scholarships/erasmus-trustfonds-scholarship
+deadline: '2027-03-01'
+deadline_note: 'Most RSM MSc programmes: 1 Oct 2026 to 1 Mar 2027; CEMS/International Management 31 Jan
+  2027. Decisions 1 May 2027'
+status: verified
+last_checked: '2026-12-06'

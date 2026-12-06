@@ -1,0 +1,26 @@
+id: jasso-student-exchange-support
+name: JASSO Student Exchange Support (Japan)
+provider: JASSO, Japan
+destination: abroad
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- any
+values:
+- international
+- need
+need_based: true
+lang_req: en
+selectivity: 2
+amount: JPY 80,000/month for 8 days up to 1 year; total with other scholarships capped at JPY 80,000/month
+summary: Monthly stipend for exchange students at a Japanese university under an agreement with their
+  home university. Apply through your university's international office. Needs good standing and financial
+  need; cannot be stacked with PROMOS or Erasmus-type funds for the same months.
+url: https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/
+deadline: null
+deadline_note: No date on the page; set by your home university, which nominates you
+status: verified
+last_checked: '2026-12-06'

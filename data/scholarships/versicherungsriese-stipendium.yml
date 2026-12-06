@@ -1,0 +1,22 @@
+id: versicherungsriese-stipendium
+name: Versicherungsriese-Stipendium
+provider: Versicherungsriese (company programme)
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- any
+values:
+- engagement
+selectivity: 3
+amount: €12,000 per funding year, no repayment
+summary: Company-funded for students of any discipline at German universities with at least two semesters
+  left on 1 Oct 2027. Selection by motivation, engagement and an essay question; grades are not a criterion.
+url: https://www.versicherungsriese.de/stipendium
+deadline: '2027-03-31'
+deadline_note: Application by email 1 to 31 March 2027 for funding year 2027/28
+status: verified
+last_checked: '2026-12-06'

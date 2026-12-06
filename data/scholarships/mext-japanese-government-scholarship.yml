@@ -1,0 +1,25 @@
+id: mext-japanese-government-scholarship
+name: MEXT Japanese Government Scholarship
+provider: MEXT / Japanese embassies
+destination: abroad
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+values:
+- international
+- research
+selectivity: 4
+amount: Typically tuition waiver, monthly stipend and flights (not confirmed)
+summary: Japanese government scholarship via the embassy recommendation route, with undergraduate, research
+  (Master/PhD) and specialised-training tracks. Apply through the Japanese embassy in your home country.
+url: https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html
+deadline: null
+deadline_note: Recruitment is typically April to May for arrival the following April; Germany date not
+  confirmed
+status: unverified
+last_checked: null

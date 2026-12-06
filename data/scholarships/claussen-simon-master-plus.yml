@@ -1,0 +1,23 @@
+id: claussen-simon-master-plus
+name: Master Plus (Claussen-Simon-Stiftung)
+provider: Claussen-Simon-Stiftung
+destination: germany
+levels:
+- master
+fields:
+- any
+nationality:
+- any
+values:
+- research
+- engagement
+- need
+selectivity: 4
+amount: €300 to €992/month depending on living costs, up to 4 semesters
+summary: For committed students with outstanding Bachelor results who start a full-time Master at a German
+  public university. Apply before the Master starts, twice a year.
+url: https://www.claussen-simon-stiftung.de/en/science-academia/master-plus/
+deadline: null
+deadline_note: Summer semester 2027 window not set yet, expected around January 2027
+status: unverified
+last_checked: null

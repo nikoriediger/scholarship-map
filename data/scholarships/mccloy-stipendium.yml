@@ -1,0 +1,27 @@
+id: mccloy-stipendium
+name: McCloy Stipendium (Harvard Kennedy School)
+provider: Studienstiftung (McCloy Academic Scholarship Program)
+destination: abroad
+levels:
+- master
+fields:
+- social
+- other
+nationality:
+- eu
+min_grade: 2.5
+grade_soft: true
+values:
+- leadership
+- international
+selectivity: 5
+amount: USD 2,500/month for 21 months, tuition reduced to a €10,000 personal contribution per year, USD
+  1,000 travel, USD 500 start-up
+summary: Funds a Master at Harvard Kennedy School (public policy, management) for graduates of all disciplines.
+  Needs at least 'gut', prior study or work abroad and a degree not older than 5 years; first work experience
+  preferred. You apply to HKS yourself. Only a partial fit for business students.
+url: https://www.studienstiftung.de/mccloy
+deadline: null
+deadline_note: Round 1 Aug to 1 Nov 2026 has passed; next round not published
+status: unverified
+last_checked: null

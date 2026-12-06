@@ -1,0 +1,23 @@
+id: exist-gruendungsstipendium
+name: EXIST-Gründungsstipendium
+provider: Federal Ministry for Economic Affairs; application via your university
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- any
+values:
+- entrepreneurship
+selectivity: 4
+amount: Monthly living stipend for up to one year (amount not confirmed on the official page)
+summary: 'Federal grant for students, graduates and researchers with an innovative, knowledge-based startup
+  idea, teams of up to three. Your university''s founding network (at TUM: UnternehmerTUM or TUM Venture
+  Labs) files the application, individuals cannot apply directly.'
+url: https://exist.de/programm/gruendungsstipendium/antragsstellung/
+deadline: null
+deadline_note: 'No fixed deadline: rolling via your university''s founding network'
+status: verified
+last_checked: '2026-12-06'

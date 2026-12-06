@@ -1,0 +1,25 @@
+id: bocconi-graduate-merit-awards
+name: Bocconi Graduate Merit Awards (MSc)
+provider: Bocconi University
+destination: europe
+levels:
+- master
+fields:
+- business
+- social
+- law
+- other
+nationality:
+- any
+values:
+- international
+lang_req: en
+selectivity: 4
+amount: 100% waiver of ordinary tuition and fees for the first MSc year (renewable with credits)
+summary: 'Merit awards for top first-year MSc applicants (a.y. 2027-28), assessed mainly on academic achievement.
+  No separate application: awards come with the admission results.'
+url: https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28
+deadline: null
+deadline_note: 'No separate deadline: follows the MSc admission round you apply in'
+status: unverified
+last_checked: null

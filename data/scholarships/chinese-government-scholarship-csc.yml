@@ -1,0 +1,25 @@
+id: chinese-government-scholarship-csc
+name: Chinese Government Scholarship (CSC)
+provider: China Scholarship Council / Chinese embassies
+destination: abroad
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+values:
+- international
+- research
+selectivity: 3
+amount: Typically tuition, accommodation and monthly allowance (not confirmed for Germany)
+summary: Chinese government scholarship for non-Chinese students at Chinese universities. German applicants
+  usually apply through the Chinese embassy route (campuschina.org) or their university.
+url: https://id.china-embassy.gov.cn/eng/sgdt/202610/t20261027_12047753.htm
+deadline: null
+deadline_note: 'No German-specific 2027/28 deadline found: check the Chinese embassy in Germany or your
+  Auslandsamt'
+status: unverified
+last_checked: null

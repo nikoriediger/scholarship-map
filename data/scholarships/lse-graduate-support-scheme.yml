@@ -1,0 +1,27 @@
+id: lse-graduate-support-scheme
+name: LSE Graduate Support Scheme
+provider: London School of Economics
+destination: abroad
+levels:
+- master
+fields:
+- business
+- social
+- law
+- other
+nationality:
+- any
+values:
+- need
+need_based: true
+lang_req: en
+selectivity: 3
+amount: £5,000 to £20,000 depending on financial need
+summary: Need-based award for taught Master applicants for 2027/28 entry (Home and Overseas). Apply via
+  the Graduate Financial Support Application after submitting your admission application. Funding is limited.
+url: https://www.lse.ac.uk/study-at-lse/graduate/fees-and-funding/graduate-support-scheme
+deadline: '2027-04-22'
+deadline_note: GFSA deadline 22 April 2027 for 2027/28 entry; outcomes from May 2027, no news by 31 Jul
+  2027 means unsuccessful
+status: verified
+last_checked: '2026-12-06'

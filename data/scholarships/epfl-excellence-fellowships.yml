@@ -1,0 +1,29 @@
+id: epfl-excellence-fellowships
+name: EPFL Master Excellence Fellowships
+provider: EPFL
+destination: abroad
+levels:
+- master
+fields:
+- stem
+- business
+- other
+nationality:
+- any
+min_grade: 1.5
+grade_soft: true
+values:
+- research
+- international
+lang_req: en
+selectivity: 5
+amount: CHF 10,000 per semester; renewable for the second Master year
+summary: 'Fellowships for the most deserving applicants to an EPFL Master, chosen on academic excellence
+  and motivation. No separate application: apply to the Master and meet the early deadline. Mostly STEM;
+  EPFL also has Management of Technology and Financial Engineering.'
+url: https://www.epfl.ch/education/master/master-excellence-fellowships
+deadline: null
+deadline_note: Page gives 15 December (external applicants) and 31 January (EPFL students) without a year;
+  later applications are not considered. Check the live page for the current year
+status: unverified
+last_checked: null

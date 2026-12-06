@@ -1,0 +1,32 @@
+id: hsg-best-talents
+name: HSG Best Talents Programme (St. Gallen)
+provider: University of St. Gallen (HSG)
+destination: abroad
+levels:
+- master
+fields:
+- business
+- law
+- social
+- other
+nationality:
+- eu
+min_grade: 1.7
+grade_soft: true
+values:
+- engagement
+- leadership
+- international
+lang_req: en
+selectivity: 4
+amount: Tuition coverage plus contribution to living expenses (amount not published); about 40 to 45 awards
+  per cohort
+summary: Donor-funded scholarship (launched autumn 2026) for Bachelor graduates from EU/EFTA countries
+  admitted to an HSG Master. Selection weighs grades, engagement beyond studies, responsibility and diverse
+  perspectives. You also need HSG Master admission.
+url: https://www.unisg.ch/en/studying/why-hsg/hsg-best-talents
+deadline: '2027-04-01'
+deadline_note: Portal opens 1 Jan 2027, deadline 1 April 2027 (11:59 pm); rolling decisions, all notified
+  by June 2027
+status: verified
+last_checked: '2026-12-06'

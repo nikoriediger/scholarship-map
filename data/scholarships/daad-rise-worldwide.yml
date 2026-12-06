@@ -1,0 +1,24 @@
+id: daad-rise-worldwide
+name: DAAD RISE Worldwide (research internships)
+provider: DAAD
+destination: global
+levels:
+- bachelor
+fields:
+- stem
+nationality:
+- de
+values:
+- research
+- internship
+- international
+lang_req: en
+selectivity: 3
+amount: Scholarship for living costs and travel, up to 3 months (amount not confirmed)
+summary: Funded 6-week to 3-month summer research internships at host labs worldwide for undergraduates
+  from Germany in biology, chemistry, computer science, physics, earth sciences and engineering.
+url: https://www.daad.de/rise/en/rise-worldwide/
+deadline: null
+deadline_note: '2027 cycle: applicant database ran 15 Oct to 30 Nov 2026 (closed); next window not stated'
+status: unverified
+last_checked: null

@@ -1,0 +1,30 @@
+id: eit-digital-master-school
+name: EIT Digital / 28DIGITAL Master School scholarships
+provider: 28DIGITAL (formerly EIT Digital), EU-funded
+destination: europe
+levels:
+- master
+fields:
+- stem
+- business
+nationality:
+- any
+min_grade: 2.0
+grade_soft: true
+values:
+- entrepreneurship
+- international
+- internship
+lang_req: en
+selectivity: 3
+amount: Full or half tuition waiver for two years; EU-funded Excellence scholarships add a living allowance
+  on selected programmes
+summary: Double-degree tech and innovation Master across European universities with an entrepreneurship
+  track. Merit-based waivers for all applicants; EU/EEA citizens can also win EU-funded Excellence scholarships
+  on selected programmes. Tech-focused (cloud, AI, chips, cyber, XR), not classic business. Application
+  fee €75.
+url: https://masterschool.28digital.eu/admissions/fees
+deadline: '2027-01-31'
+deadline_note: Application period 1 closes 31 Jan 2027 (23:59 CET); later periods not on the page
+status: verified
+last_checked: '2026-12-06'

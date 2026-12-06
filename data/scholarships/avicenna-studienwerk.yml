@@ -1,0 +1,26 @@
+id: avicenna-studienwerk
+name: Avicenna-Studienwerk
+provider: Avicenna-Studienwerk e.V.
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- eu
+values:
+- engagement
+- leadership
+- need
+need_based: true
+selectivity: 4
+amount: Up to €855/month BAföG-based + €300 study-cost allowance, plus insurance surcharges
+summary: For talented, socially engaged MUSLIM students (non-Muslims with a clear Islam-dialogue focus
+  can be considered) at German universities. At least 4 semesters of standard study time must remain;
+  German C1 required.
+url: https://www.avicenna-studienwerk.de/stipendium/
+deadline: '2027-04-01'
+deadline_note: Fixed deadlines 1 April and 1 October; 2027 date derived from the recurring rule
+status: unverified
+last_checked: null

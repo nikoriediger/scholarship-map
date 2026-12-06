@@ -1,0 +1,26 @@
+id: eles
+name: ELES Studienförderung (Ernst Ludwig Ehrlich Studienwerk)
+provider: Ernst Ludwig Ehrlich Studienwerk
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- eu
+values:
+- engagement
+- leadership
+- need
+need_based: true
+selectivity: 4
+amount: €300/month study-cost allowance + up to €855 BAföG-based support, plus insurance surcharges; not
+  repaid
+summary: For talented, engaged JEWISH students at recognised universities in Germany, the EU or Switzerland,
+  with an ideational programme. Bachelor applicants need at least 4 semesters left, Master at least 3.
+url: https://eles-studienwerk.de/foerderung/studierendenfoerderung/
+deadline: '2027-04-30'
+deadline_note: Windows 1-30 April and 1-31 October (usually); 2027 date inferred from the stated rule
+status: unverified
+last_checked: null

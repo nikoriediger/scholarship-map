@@ -1,0 +1,28 @@
+id: daad-jahresstipendium
+name: DAAD Jahresstipendium (year abroad)
+provider: DAAD
+destination: abroad
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- eu
+min_grade: 2.0
+grade_soft: true
+values:
+- international
+selectivity: 3
+amount: Monthly rate by host country, travel allowance, insurance, optional tuition subsidy (typically
+  up to €2,500)
+summary: One academic year abroad for students at German universities (Bachelor from the 2nd semester,
+  Master). All subjects, no work-experience rule. Single semesters, pure language courses and thesis-only
+  stays are not funded. Erasmus+ countries and the UK are excluded.
+url: https://www2.daad.de/ausland/studieren/stipendium/de/70-stipendien-finden-und-bewerben/?detail=57503530
+deadline: '2027-02-18'
+deadline_note: 'Depends on host region: 18 Feb 2027 (Australia, NZ, Japan, Korea, SE Asia, Oceania), 17
+  Mar 2027 (Latin America, Africa, Middle East). USA, Canada, Europe and China 2027/28 deadlines have
+  passed'
+status: verified
+last_checked: '2026-12-06'

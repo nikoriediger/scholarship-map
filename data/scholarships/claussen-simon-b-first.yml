@@ -1,0 +1,22 @@
+id: claussen-simon-b-first
+name: B-First (first-generation students)
+provider: Claussen-Simon-Stiftung
+destination: germany
+levels:
+- bachelor
+fields:
+- any
+nationality:
+- any
+values:
+- engagement
+- need
+selectivity: 3
+amount: Monthly support based on living costs plus workshops and coaching
+summary: For first-generation students (neither parent attended university) starting a Bachelor, at most
+  in their first semester when applying.
+url: https://www.claussen-simon-stiftung.de/bfirst
+deadline: null
+deadline_note: 2026 round closed; applications reopen end of June 2027, dates to be announced
+status: unverified
+last_checked: null

@@ -1,0 +1,26 @@
+id: clarendon-scholarships-oxford
+name: Clarendon Scholarships (Oxford)
+provider: University of Oxford
+destination: europe
+levels:
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+min_grade: 1.3
+grade_soft: true
+values:
+- research
+- leadership
+lang_req: en
+selectivity: 5
+amount: Full funding (course fees plus living grant), exact amount not confirmed
+summary: 'Highly competitive merit scholarships for Oxford Master and DPhil students. No separate application:
+  applicants who meet their course''s December or January funding deadline are considered automatically.'
+url: https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants
+deadline: null
+deadline_note: Depends on the course (December or January funding deadline); check the course page
+status: unverified
+last_checked: null

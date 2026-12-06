@@ -1,0 +1,26 @@
+id: imperial-great-scholarship
+name: GREAT Imperial College London Scholarship (Germany)
+provider: Imperial College London with British Council GREAT
+destination: abroad
+levels:
+- master
+fields:
+- any
+nationality:
+- de
+min_grade: 1.5
+grade_soft: true
+values:
+- international
+- research
+lang_req: en
+selectivity: 4
+amount: £15,000 towards tuition; one award for Germany
+summary: One-year award for German applicants (among five countries) for 2027/28 postgraduate entry at
+  Imperial. Needs Overseas fee status. Only one award for Germany, so very competitive.
+url: https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/great---imperial-college-london-scholarship-20272028.php
+deadline: null
+deadline_note: 'A search summary showed 6 Jan 2027 but the page could not be read: check the official
+  page'
+status: unverified
+last_checked: null

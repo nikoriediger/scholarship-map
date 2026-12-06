@@ -227,7 +227,7 @@ function viewDeadlines() {
 
 function viewLandscape() {
   const ev = allEvals().filter(e => e.ok);
-  const W = 720, H = 420, pl = 50, pb = 40, pt = 14, pr = 14, ns = "http://www.w3.org/2000/svg";
+  const W = Math.max(300, Math.min(720, ($("#view").clientWidth || 720) - 40)), H = W < 500 ? Math.round(W * 1.05) : 420, pl = 44, pb = 40, pt = 14, pr = 14, ns = "http://www.w3.org/2000/svg";
   const mk = (t, a, txt) => { const e = document.createElementNS(ns, t); for (const [k, v] of Object.entries(a || {})) e.setAttribute(k, v); if (txt != null) e.textContent = txt; return e; };
   const svg = mk("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": "Scholarship landscape: fit versus selectivity" });
   const x = c => pl + (c - 1) / 4 * (W - pl - pr), y = f => H - pb - f / 100 * (H - pb - pt);

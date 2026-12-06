@@ -1,0 +1,27 @@
+id: um-candriam-scholarship
+name: Candriam Scholarship (Maastricht University)
+provider: Maastricht University (sponsored by Candriam)
+destination: europe
+levels:
+- master
+fields:
+- business
+- other
+nationality:
+- eu
+values:
+- need
+- international
+need_based: true
+lang_req: en
+selectivity: 3
+amount: '2026-27 cycle: tuition, study materials and about €975/month living; amounts change yearly'
+summary: For FIRST-GENERATION students from EU/EEA (neither parent attended university) starting a full-time
+  Maastricht Master, e.g. International Business with Sustainable Finance or Entrepreneurship. Needs CV,
+  motivation letter and a reference.
+url: https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/candriam-scholarship
+deadline: null
+deadline_note: 2026-27 deadline was 1 May 2026; applications reopen 1 Feb 2027, closing date not stated
+  yet
+status: unverified
+last_checked: null

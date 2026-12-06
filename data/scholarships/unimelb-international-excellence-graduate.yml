@@ -1,0 +1,22 @@
+id: unimelb-international-excellence-graduate
+name: Melbourne International Excellence Scholarship (Graduate)
+provider: University of Melbourne
+destination: abroad
+levels:
+- master
+fields:
+- any
+nationality:
+- any
+values:
+- international
+lang_req: en
+selectivity: 3
+amount: 20% fee remission
+summary: Automatic-consideration fee remission for high-achieving international students starting a coursework
+  Master from 2027. No application needed; cannot be combined with other fee sponsorship.
+url: https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-graduate
+deadline: null
+deadline_note: Considered automatically on admission; no date read
+status: unverified
+last_checked: null

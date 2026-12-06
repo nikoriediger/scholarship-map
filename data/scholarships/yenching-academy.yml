@@ -1,0 +1,30 @@
+id: yenching-academy
+name: Yenching Academy (Peking University)
+provider: Peking University
+destination: abroad
+levels:
+- master
+fields:
+- social
+- humanities
+- other
+nationality:
+- any
+min_grade: 1.5
+grade_soft: true
+values:
+- international
+- leadership
+- engagement
+- research
+lang_req: en
+selectivity: 5
+amount: 'Fully funded: tuition, accommodation, monthly stipend, flight and field-study costs'
+summary: Interdisciplinary, English-taught two-year Master in China Studies. Open to non-Chinese citizens
+  with a Bachelor's degree in any field. China-focused, so a poor fit for pure business or tech.
+url: https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm
+deadline: null
+deadline_note: 2027 intake deadline for international candidates was 30 Nov 2026 (passed); next cycle
+  expected around Sept 2027
+status: verified
+last_checked: '2026-12-06'

@@ -1,0 +1,23 @@
+id: aufstiegsstipendium
+name: Aufstiegsstipendium
+provider: SBB Stiftung Begabtenförderung berufliche Bildung
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- eu
+values:
+- need
+- engagement
+selectivity: 3
+amount: Full-time €1,072/month (992 + 80 book allowance), +€160 per child under 14; part-time €3,045/year
+summary: For people with completed vocational training, at least 2 years of work experience and proven
+  professional excellence who start a first degree. No school-leaving certificate or age limit required.
+url: https://www.sbb-stipendien.de/aufstiegsstipendium
+deadline: '2027-05-31'
+deadline_note: 'Round 2027/II: online application 23 Mar to 31 May 2027 (round 2027/I closed 30 Nov 2026)'
+status: unverified
+last_checked: null

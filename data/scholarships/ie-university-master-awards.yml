@@ -1,0 +1,27 @@
+id: ie-university-master-awards
+name: IE University Master's Awards
+provider: IE University / IE Business School
+destination: europe
+levels:
+- master
+fields:
+- business
+- stem
+- law
+- social
+nationality:
+- any
+values:
+- leadership
+- international
+- entrepreneurship
+lang_req: en
+selectivity: 3
+amount: IE Awards cover 10% to 40% of tuition; direct merit awards are granted automatically at admission
+summary: Direct merit awards are granted automatically on admission, no separate application. IE Awards
+  need a financial aid application and weigh merit and financial need.
+url: https://www.ie.edu/financial-aid/masters/awardsandscholarships/
+deadline: null
+deadline_note: IE Awards deadline is the programme start date; no calendar date on the page
+status: unverified
+last_checked: null

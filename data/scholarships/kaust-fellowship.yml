@@ -1,0 +1,25 @@
+id: kaust-fellowship
+name: KAUST Fellowship (MS and PhD)
+provider: KAUST, Saudi Arabia
+destination: abroad
+levels:
+- master
+- phd
+fields:
+- stem
+nationality:
+- any
+values:
+- research
+- international
+lang_req: en
+selectivity: 4
+amount: Fellowship covering tuition, housing, health insurance and relocation, plus a stipend (stipend
+  not confirmed)
+summary: KAUST funds admitted MS and PhD students through a fellowship, with no separate scholarship application.
+  Fall 2027 is open to international applicants in science, engineering and applied maths.
+url: https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
+deadline: '2027-01-03'
+deadline_note: Fall 2027, Round 2 application deadline; the official page marks dates as tentative
+status: unverified
+last_checked: null

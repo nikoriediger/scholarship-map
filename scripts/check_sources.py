@@ -75,7 +75,8 @@ def main():
         try:
             text = fetch_text(sch["url"])
         except (urllib.error.URLError, TimeoutError, ValueError, OSError) as e:
-            lines.append(f"- BROKEN `{sch['id']}`: {sch['url']} ({e})")
+            blocked = isinstance(e, urllib.error.HTTPError) and e.code in (403, 429)
+            lines.append(f"- {'BLOCKED (site refuses bots, check by hand)' if blocked else 'BROKEN'} `{sch['id']}`: {sch['url']} ({e})")
             continue
         h = hashlib.sha256(text.encode()).hexdigest()[:16]
         old = hashes.get(sch["id"])

@@ -1,0 +1,26 @@
+id: anu-chancellors-international-scholarship
+name: ANU Chancellor's International Scholarship
+provider: Australian National University
+destination: abroad
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- any
+values:
+- international
+lang_req: en
+selectivity: 3
+amount: 25% or 50% tuition reduction for the full degree, plus guaranteed first-year accommodation if
+  wanted
+summary: Automatic merit-based tuition reduction for commencing overseas students, assessed on the admission
+  application. The value depends on your citizenship category; the page shows contradictory status, so
+  check before relying on it.
+url: https://study.anu.edu.au/scholarships/find-scholarship/anu-chancellors-international-scholarship
+deadline: null
+deadline_note: Page is contradictory (open all year vs closed); no date stated. Ask the ANU recruitment
+  team
+status: unverified
+last_checked: null

@@ -1,0 +1,23 @@
+id: erp-stipendium
+name: ERP-Stipendium (USA)
+provider: Studienstiftung (ERP Special Fund, Federal Ministry for Economic Affairs)
+destination: abroad
+levels:
+- master
+fields:
+- any
+nationality:
+- eu
+values:
+- international
+- leadership
+selectivity: 5
+amount: USD 2,500/month, up to USD 25,000 tuition per year, USD 1,000 travel, USD 500 start-up
+summary: Funds a 1 to 2 year Master (or research stay) at US universities for graduates of all disciplines
+  except artistic studies. An excellent first degree is expected, not older than 5 years. Harvard Kennedy
+  School is covered by McCloy instead.
+url: https://www.studienstiftung.de/en/erp
+deadline: null
+deadline_note: 2027/28 round ran 1 Jul to 20 Sep 2026 (passed); next date not stated
+status: unverified
+last_checked: null

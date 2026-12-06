@@ -1,0 +1,25 @@
+id: eth-excellence-scholarship-esop
+name: ETH Zurich Excellence Scholarship (ESOP)
+provider: ETH Zurich
+destination: europe
+levels:
+- master
+fields:
+- stem
+nationality:
+- any
+min_grade: 1.5
+grade_soft: true
+values:
+- research
+- international
+lang_req: en
+selectivity: 5
+amount: CHF 12,000 per semester (CHF 13,500 from HS27) plus tuition waiver, 3 to 4 semesters
+summary: 'Merit scholarship for outstanding Master students at ETH Zurich: top-10% Bachelor result, a
+  self-written thesis pre-proposal and two referees. Not for people already enrolled in or holding a Master.'
+url: https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html
+deadline: null
+deadline_note: Window 1-30 Nov 2026 (for HS27 start) has closed; next window probably Nov 2027, not stated
+status: verified
+last_checked: '2026-12-06'

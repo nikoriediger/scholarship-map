@@ -1,0 +1,21 @@
+id: thomas-weiland-mint-master
+name: MINT-Masterstipendien
+provider: Thomas Weiland Wissenschaftsstiftung
+destination: germany
+levels:
+- master
+fields:
+- stem
+nationality:
+- any
+values:
+- research
+selectivity: 5
+amount: €750/month for 2 years
+summary: Up to 25 scholarships for STEM students with top Bachelor results (best 3% of their programme)
+  who start a Master at a renowned German university.
+url: https://thomas-weiland.org/thomas-weiland-wissenschaftsstiftung/mint-masterstipendien/
+deadline: null
+deadline_note: 2026 call closed 30 June 2026; next call planned spring 2027, no date published
+status: unverified
+last_checked: null

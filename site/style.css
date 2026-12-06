@@ -141,3 +141,14 @@ body.noscroll{overflow:hidden}
 .stars{letter-spacing:1px;color:var(--warn);font-size:12px;margin-top:3px}
 .hsetup{max-height:52%;overflow:auto;flex:none}
 .hlog{min-height:120px}
+
+@media (max-width:560px){
+  header,main{padding-left:16px;padding-right:16px}
+  .sub{font-size:12px}
+  nav{display:flex;width:100%}
+  nav button{flex:1;padding:8px 4px;font-size:13px}
+  .pickrow{flex-direction:column;align-items:stretch;gap:8px}
+  .pickrow .btn{width:100%}
+  .card{padding:15px 15px}
+  .hpanel{padding:14px 14px}
+}
