@@ -51,7 +51,7 @@ const I18N = {
     // deadlines tab
     dl_cal: "Add these deadlines to my calendar (.ics)", dl_sub: "Subscribe to all verified deadlines (calendar feed)", dl_none: "No dated upcoming deadlines yet for programmes you are eligible for. Dates are added as they are verified.", dl_rolling: "Rolling, unknown or passed deadlines (eligible)",
     // landscape
-    ls_x: "Selectivity (5 = very hard to get)", ls_y: "Your fit", ls_tip: "Tap a dot for details. Blue = Germany, orange = abroad, purple = Europe, green = global.", ls_note: "Top-left is the sweet spot: good fit, lower selectivity. Top-right is worth a strong application.",
+    ls_how: "Closer to the centre = better fit for you (the score already accounts for how selective a programme is). Colour and sector = where you would study.", ls_you: "best fit", ls_r1: "high fit", ls_r2: "medium fit", ls_r3: "lower fit", ls_tip: "Tap a dot to see the programme.",
     // tracker
     tr_title: "My applications", tr_empty: "Nothing saved yet. Tap ☆ Save on a programme to track it here: status, notes and a calendar reminder.", tr_cal: "Calendar for my deadlines (.ics, with reminders)", tr_remove: "Remove", tr_note: "Notes…", tr_cal1: "Add to calendar", tr_summary: "{n} on my list",
     st_saved: "Saved", st_planning: "Planning", st_applying: "Applying", st_submitted: "Submitted", st_won: "Got it 🎉", st_rejected: "Rejected",
@@ -119,7 +119,7 @@ const I18N = {
     sh_title: "Realistisch bleiben, trotzdem anfangen.", sh_text: "Die meisten Stipendienbewerbungen werden abgelehnt, auch gute, und das ist normal. Wenige Bewerbungen, bei denen du wirklich passt, schlagen viele Außenseiterchancen. Fang hiermit an:",
     sh_deadline: "Frist in {n} Tagen", sh_nodl: "keine feste Frist",
     dl_cal: "Diese Fristen in meinen Kalender (.ics)", dl_sub: "Alle geprüften Fristen abonnieren (Kalender-Feed)", dl_none: "Noch keine datierten Fristen für Programme, für die du berechtigt bist. Termine kommen, sobald sie geprüft sind.", dl_rolling: "Laufend, unbekannt oder abgelaufen (berechtigt)",
-    ls_x: "Auswahl (5 = sehr schwer zu bekommen)", ls_y: "Deine Passung", ls_tip: "Tippe auf einen Punkt. Blau = Deutschland, orange = Ausland, lila = Europa, grün = weltweit.", ls_note: "Oben links ist der Sweet Spot: gute Passung, geringere Auswahl. Oben rechts lohnt sich eine starke Bewerbung.",
+    ls_how: "Näher an der Mitte = bessere Passung für dich (die Punktzahl berücksichtigt schon, wie hart die Auswahl ist). Farbe und Sektor = wo du damit studieren würdest.", ls_you: "beste Passung", ls_r1: "hohe Passung", ls_r2: "mittlere Passung", ls_r3: "geringere Passung", ls_tip: "Tippe auf einen Punkt, um das Programm zu sehen.",
     tr_title: "Meine Bewerbungen", tr_empty: "Noch nichts gemerkt. Tippe bei einem Programm auf ☆ Merken: Status, Notizen und Kalender-Erinnerung landen hier.", tr_cal: "Kalender für meine Fristen (.ics, mit Erinnerungen)", tr_remove: "Entfernen", tr_note: "Notizen…", tr_cal1: "In den Kalender", tr_summary: "{n} auf meiner Liste",
     st_saved: "Gemerkt", st_planning: "In Planung", st_applying: "Bewerbe mich", st_submitted: "Abgeschickt", st_won: "Zusage 🎉", st_rejected: "Absage",
     c_title: "Stipendium ergänzen oder korrigieren", c_intro: "Trag ein, was du von der offiziellen Seite weißt. Daraus entsteht eine fertige Datei fürs Projekt. Du kannst sie als GitHub-Issue schicken (kostenloses GitHub-Konto), ein Maintainer übernimmt sie.",

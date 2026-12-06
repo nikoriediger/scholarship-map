@@ -224,26 +224,67 @@ function viewDeadlines() {
   return h("div", {}, out);
 }
 
-/* ---------- landscape ---------- */
+/* ---------- map: radar. Centre = best fit for you, outer rings = weaker fit. Sector/colour = where you study. ---------- */
+const DCOL = { germany: "#1f5eff", abroad: "#e0563a", europe: "#8a5cf6", global: "#1a9d6b" };
 function viewLandscape() {
   const ev = allEvals().filter(e => e.ok);
-  const W = Math.max(300, Math.min(720, ($("#view").clientWidth || 720) - 40)), H = W < 500 ? Math.round(W * 1.05) : 420, pl = 44, pb = 40, pt = 14, pr = 14, ns = "http://www.w3.org/2000/svg";
-  const mk = (tg, a, txt) => { const e = document.createElementNS(ns, tg); for (const [k, v] of Object.entries(a || {})) e.setAttribute(k, v); if (txt != null) e.textContent = txt; return e; };
-  const svg = mk("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": t("tab_landscape") });
-  const x = c => pl + (c - 1) / 4 * (W - pl - pr), y = f => H - pb - f / 100 * (H - pb - pt);
-  [0, 25, 50, 75, 100].forEach(f => svg.append(mk("line", { x1: pl, x2: W - pr, y1: y(f), y2: y(f), stroke: "var(--line)" }), mk("text", { x: pl - 8, y: y(f) + 4, "text-anchor": "end" }, f)));
-  [1, 2, 3, 4, 5].forEach(c => svg.append(mk("text", { x: x(c), y: H - pb + 16, "text-anchor": "middle" }, c)));
-  svg.append(mk("text", { x: W / 2, y: H - 6, "text-anchor": "middle" }, t("ls_x")), mk("text", { x: 12, y: H / 2, transform: `rotate(-90 12 ${H / 2})`, "text-anchor": "middle" }, t("ls_y")));
-  const colr = { germany: "#1f5eff", abroad: "#e0563a", europe: "#8a5cf6", global: "#1a9d6b" };
-  const tip = h("div", { class: "hint", style: "min-height:20px;margin-top:6px" }, t("ls_tip"));
-  const seen = {};
-  ev.forEach(e => {
-    const k = e.comp + "-" + Math.round(e.fit / 12); seen[k] = (seen[k] || 0) + 1;
-    const dot = mk("circle", { cx: x(e.comp) + ((seen[k] - 1) % 5 * 9 - 18), cy: y(e.fit), r: 8, fill: colr[e.s.destination] || "#888", "fill-opacity": .75, stroke: "var(--card)", style: "cursor:pointer" });
-    dot.addEventListener("click", () => { tip.textContent = e.s.name + " · " + e.fit + " · " + t(e.verdict.key) + " · " + (e.s.amount || ""); });
-    svg.append(dot);
+  const W = Math.max(300, Math.min(660, ($("#view").clientWidth || 660) - 40)), cx = W / 2, cy = W / 2, R = W / 2 - (W < 480 ? 24 : 34), ns = "http://www.w3.org/2000/svg";
+  const dr = W < 480 ? 7 : 9;
+  const mk = (tg, at, txt) => { const e = document.createElementNS(ns, tg); for (const [k, v] of Object.entries(at || {})) e.setAttribute(k, v); if (txt != null) e.textContent = txt; return e; };
+  const hi = Math.max(70, ...ev.map(e => e.eff)) + 4, lo = Math.min(...ev.map(e => e.eff), 40) - 4;   // spread dots over the real score range
+  const rad = eff => R * (0.14 + 0.82 * Math.min(1, Math.max(0, (hi - eff) / (hi - lo))));
+  const SECT = ["germany", "abroad", "europe", "global"], rad2 = a => a * Math.PI / 180;
+  const pt = (r, deg) => [cx + r * Math.sin(rad2(deg)), cy - r * Math.cos(rad2(deg))];   // 0deg = top, clockwise
+  const svg = mk("svg", { viewBox: `0 0 ${W} ${W}`, width: "100%", role: "group", "aria-label": t("tab_landscape") });
+  SECT.forEach((d, i) => {   // faint coloured wedges
+    const [x1, y1] = pt(R, i * 90), [x2, y2] = pt(R, i * 90 + 90);
+    svg.append(mk("path", { d: `M${cx} ${cy} L${x1} ${y1} A${R} ${R} 0 0 1 ${x2} ${y2} Z`, fill: DCOL[d], "fill-opacity": .07 }));
+    const [lx, ly] = pt(R + 17, i * 90 + 45);
+    svg.append(mk("text", { x: lx, y: ly + 4, "text-anchor": "middle", fill: DCOL[d], style: "font-weight:650;font-size:12px" }, t("d_" + d)));
   });
-  return h("div", {}, h("div", { class: "card" }, svg, tip), h("p", { class: "hint" }, t("ls_note")));
+  [[66, "ls_r1"], [46, "ls_r2"], [26, "ls_r3"]].filter(([eff]) => eff < hi && eff > lo).forEach(([eff, k]) => {
+    svg.append(mk("circle", { cx, cy, r: rad(eff), fill: "none", stroke: "var(--border-strong)", "stroke-dasharray": "3 4" }));
+    svg.append(mk("text", { x: cx - 5, y: cy - rad(eff) + 12, "text-anchor": "end", fill: "var(--mut)", style: "font-size:10.5px" }, t(k)));
+  });
+  svg.append(mk("circle", { cx, cy, r: 5, fill: "var(--acc)" }));
+  // place dots inside their sector, then push overlapping ones apart
+  const cnt = {}, idx = {};
+  ev.forEach(e => cnt[e.s.destination] = (cnt[e.s.destination] || 0) + 1);
+  const dots = ev.map(e => {
+    const d = e.s.destination, si = Math.max(0, SECT.indexOf(d)), k = idx[d] = (idx[d] || 0) + 1, r = rad(e.eff);
+    const ang = si * 90 + 8 + (k - .5) / cnt[d] * 74, [x, y] = pt(r, ang); return { e, si, r, x, y };
+  });
+  for (let it = 0; it < 60; it++) {
+    for (let a = 0; a < dots.length; a++) for (let b = a + 1; b < dots.length; b++) {
+      const A = dots[a], B = dots[b]; let dx = B.x - A.x, dy = B.y - A.y, d = Math.hypot(dx, dy) || .01;
+      if (d < dr * 2 + 2) { const k = (dr * 2 + 2 - d) / 2 / d; A.x -= dx * k; A.y -= dy * k; B.x += dx * k; B.y += dy * k; }
+    }
+    dots.forEach(D => {   // keep each dot in its wedge and at its fit distance (distance = meaning)
+      const dx = D.x - cx, dy = D.y - cy; let ang = (Math.atan2(dx, -dy) * 180 / Math.PI + 360) % 360;
+      ang = Math.min(D.si * 90 + 84, Math.max(D.si * 90 + 6, ang)); [D.x, D.y] = pt(D.r, ang);
+    });
+  }
+  const panel = h("div", { class: "card mappanel" }, h("div", { class: "hint" }, t("ls_tip")));
+  let selDot = null;
+  const show = (D, g) => {
+    if (selDot) selDot.setAttribute("stroke-width", 2); selDot = g.firstChild; selDot.setAttribute("stroke-width", 4);
+    const e = D.e, s = e.s;
+    panel.replaceChildren(h("div", { class: "row" },
+      h("div", { class: "score" }, h("div", { class: "ring t-" + e.verdict.tone, style: "--p:" + e.eff }, h("b", {}, e.eff)), h("div", { class: "vlabel t-" + e.verdict.tone }, t(e.verdict.key))),
+      h("div", { style: "flex:1;min-width:0" }, h("div", { class: "title" }, linkOrText(s)), h("div", { class: "meta" }, [s.provider, s.amount].filter(Boolean).join(" · ")),
+        h("div", { class: "odds" }, t("odds" + e.comp)), dlNode(s),
+        h("div", { class: "btnrow", style: "margin:8px 0 0" }, h("button", { class: "btn pri small", onclick: () => openHelper(s) }, t("start_app")), saveBtn(s)))));
+  };
+  dots.sort((a, b) => a.e.eff - b.e.eff).forEach(D => {   // best-fit dots are drawn last (on top)
+    const g = mk("g", { tabindex: 0, role: "button", "aria-label": D.e.s.name + ", " + D.e.eff, style: "cursor:pointer;outline:none" });
+    g.append(mk("circle", { cx: D.x, cy: D.y, r: dr, fill: DCOL[D.e.s.destination] || "#888", "fill-opacity": .85, stroke: "var(--raised)", "stroke-width": 2 }),
+      mk("circle", { cx: D.x, cy: D.y, r: dr + 7, fill: "transparent" }));   // larger invisible hit area for fingers
+    g.addEventListener("click", () => show(D, g));
+    g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); show(D, g); } });
+    svg.append(g);
+  });
+  const legend = h("div", { class: "legend" }, SECT.map(d => h("span", {}, h("i", { style: "background:" + DCOL[d] }), t("d_" + d) + " (" + ev.filter(e => e.s.destination === d).length + ")")));
+  return h("div", {}, h("div", { class: "card" }, h("p", { class: "hint", style: "margin-top:0" }, t("ls_how")), svg, legend), panel);
 }
 
 /* ---------- my list (tracker) ---------- */

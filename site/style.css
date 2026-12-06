@@ -163,3 +163,7 @@ pre.yaml{margin:0;padding:12px 14px;border-radius:.8rem;background:var(--muted);
 header{flex-wrap:wrap}
 @media (max-width:560px){.flt{gap:8px}.chk{margin-right:8px}header .btn.small{padding:4px 10px}}
 @media (max-width:560px){h1{font-size:19px;white-space:nowrap}.sub{font-size:12px}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:13px;color:var(--fg-soft);justify-content:center}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.mappanel{min-height:70px}
+svg g:focus-visible circle:first-child{stroke:var(--fg);stroke-width:3}
