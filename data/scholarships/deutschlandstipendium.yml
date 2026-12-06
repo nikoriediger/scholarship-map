@@ -14,15 +14,14 @@ grade_soft: false
 values:
 - engagement
 - leadership
-university: tum
 selectivity: 3
 amount: €300/month for at least 2 semesters
 summary: '€300/month (half federal, half private funder). Minimum grade 2.4 (school-leaving grade or study
   average), exceptions for illness or caregiving. Selection: academics 60%, engagement 20%, social criteria
   15%, work and awards 5%. Not for students past standard study time or with 30+ €/month of other merit
   funding.'
-url: https://www.tum.de/studium/studienfinanzierung/stipendien/stipendien-der-tum/deutschlandstipendium/bewerben
+url: https://www.deutschlandstipendium.de/
 deadline: null
-deadline_note: 'TUM: next round (funding year 27/28) in summer 2027, dates announced from spring 2027'
-status: verified
-last_checked: '2026-12-06'
+deadline_note: Each university runs its own call (often in spring or summer); apply at your own university
+status: unverified
+last_checked: null

@@ -16,6 +16,8 @@ NAT = {"any", "de", "eu", "noneu"}
 FIELDS = {"any", "business", "health", "stem", "social", "humanities", "law", "arts", "other"}
 VALUES = {"engagement", "entrepreneurship", "research", "leadership", "international", "internship", "sport", "need"}
 STATUS = {"verified", "unverified"}
+STATES = {"baden-wuerttemberg", "bavaria", "berlin", "brandenburg", "bremen", "hamburg", "hesse", "mecklenburg-vorpommern", "lower-saxony",
+          "north-rhine-westphalia", "rhineland-palatinate", "saarland", "saxony", "saxony-anhalt", "schleswig-holstein", "thuringia"}
 DENOM = {"catholic", "protestant", "jewish", "muslim"}
 REQUIRED = ["id", "name", "provider", "destination", "levels", "fields", "nationality", "selectivity", "url", "status"]
 
@@ -43,10 +45,8 @@ def check(d, fname):
     bad = set(d.get("denomination", [])) - DENOM
     if bad:
         errs.append(f"denomination: invalid {sorted(bad)}; allowed {sorted(DENOM)}")
-    if d.get("state") not in (None, "bavaria"):
-        errs.append("state must be 'bavaria' (more states: add in scripts/build.py and site/match.js)")
-    if d.get("university") not in (None, "tum"):
-        errs.append("university must be 'tum' (more: add in scripts/build.py and site/match.js)")
+    if d.get("state") not in (None, *STATES):
+        errs.append(f"state: invalid {d.get('state')!r}; allowed {sorted(STATES)}")
     for k in ("max_age", "max_semester"):
         if k in d and not isinstance(d[k], int):
             errs.append(f"{k} must be an integer")

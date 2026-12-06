@@ -18,12 +18,12 @@ const KEYS = {
   level: ["bachelor", "master", "phd"], nat: ["de", "eu", "noneu"], english: ["a2", "b1", "b2", "c1", "c2"],
   field: ["business", "health", "stem", "social", "humanities", "law", "arts", "other"],
   dest: ["germany", "abroad", "europe"], exp: ["engagement", "entrepreneurship", "research", "leadership", "international", "internship", "sport", "need"],
-  denom: ["none", "catholic", "protestant", "jewish", "muslim", "other"], uni: ["tum", "bavaria", "germany", "none"], income: ["unknown", "low", "medium", "high"],
+  denom: ["none", "catholic", "protestant", "jewish", "muslim", "other"], state: ["none", "baden-wuerttemberg", "bavaria", "berlin", "brandenburg", "bremen", "hamburg", "hesse", "mecklenburg-vorpommern", "lower-saxony", "north-rhine-westphalia", "rhineland-palatinate", "saarland", "saxony", "saxony-anhalt", "schleswig-holstein", "thuringia"], income: ["unknown", "low", "medium", "high"],
 };
-const PFX = { level: "lvl_", nat: "nat_", english: "eng_", field: "fld_", dest: "dst_", exp: "exp_", denom: "den_", uni: "uni_", income: "inc_" };
-const opts = key => Object.fromEntries(KEYS[key].map(k => [k, t(PFX[key] + k)]));
+const PFX = { level: "lvl_", nat: "nat_", english: "eng_", field: "fld_", dest: "dst_", exp: "exp_", denom: "den_", state: "st_", income: "inc_" };
+const opts = key => Object.fromEntries(KEYS[key].map(k => [k, t(PFX[key] + k.replace(/-/g, "_"))]));
 const EMPTY = { level: "bachelor", semester: 3, field: "business", gpa: "", nat: "de", english: "c1", dest: ["germany", "abroad"], exp: [],
-  age: "", firstGen: false, income: "unknown", denom: "none", uni: "germany", vocational: false };
+  age: "", firstGen: false, income: "unknown", denom: "none", state: "none", vocational: false };
 const STATUSES = ["saved", "planning", "applying", "submitted", "won", "rejected"];
 const DAY = 864e5;
 
@@ -66,6 +66,7 @@ function whyText(w) {
   if (p.v) p.v = t("exp_" + p.v).toLowerCase();
   if (p.vals) p.vals = p.vals.map(v => t("exp_" + v).toLowerCase()).join(", ");
   if (p.d) p.d = t("d_" + p.d);
+  if (p.st) p.st = t("st_" + p.st.replace(/-/g, "_"));
   return t(w.k, p);
 }
 const fmtDate = iso => new Date(iso + "T12:00").toLocaleDateString(dateLoc(), { day: "numeric", month: "short", year: "numeric" });
@@ -103,7 +104,7 @@ function viewProfile() {
     h("div", { class: "card" },
       h("div", { class: "mh", style: "margin-top:0" }, t("p_more")), h("p", { class: "hint", style: "margin-top:0" }, t("p_more_hint")),
       h("div", { class: "grid" },
-        field(t("p_uni"), sel("uni")), field(t("p_age"), age), field(t("p_income"), sel("income")), field(t("p_denom"), sel("denom"))),
+        field(t("p_uni"), sel("state")), field(t("p_age"), age), field(t("p_income"), sel("income")), field(t("p_denom"), sel("denom"))),
       h("div", { style: "margin-top:10px" }, check(t("p_firstgen"), "firstGen"), check(t("p_voc"), "vocational")),
       h("p", { class: "hint" }, t("p_stored")),
       h("div", { class: "btnrow" },
@@ -189,7 +190,14 @@ function viewMatches() {
   const picks = SM.startHere(ev);
   if (picks.length && !filt.q) out.push(pickCard(picks));
   list.forEach(e => out.push(card(e)));
+  out.push(moreCard());
   return h("div", {}, out);
+}
+const MORE = [["DAAD scholarship database", "https://www.daad.de/en/study-and-research-in-germany/scholarships/"], ["myStipendium (Germany)", "https://www.mystipendium.de/"],
+  ["EURAXESS (research and PhD funding, Europe)", "https://euraxess.ec.europa.eu/"], ["Scholarship Portal (study abroad worldwide)", "https://www.scholarshipportal.com/"], ["Erasmus+ (EU)", "https://erasmus-plus.ec.europa.eu/"]];
+function moreCard() {
+  return h("div", { class: "card" }, h("div", { class: "title" }, t("more_title")), h("p", { class: "hint" }, t("more_text")),
+    h("div", { class: "chips" }, MORE.map(([l, u]) => h("a", { class: "chip", href: u, target: "_blank", rel: "noopener", style: "text-decoration:none" }, l + " ↗"))));
 }
 function pickCard(picks) {
   const why = e => { const d = daysLeft(e.s.deadline); return [t(e.verdict.key), d != null ? t("sh_deadline", { n: d }) : t("sh_nodl"), e.s.amount].filter(Boolean).join(" · "); };

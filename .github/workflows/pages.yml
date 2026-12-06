@@ -24,6 +24,8 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
       - run: python scripts/build.py
+      - name: Cache-bust asset URLs
+        run: sed -i -E "s#(src|href)=\"(theme|i18n|match|app)\\.js\"#\\1=\"\\2.js?v=${GITHUB_SHA::8}\"#; s#href=\"style.css\"#href=\"style.css?v=${GITHUB_SHA::8}\"#" site/index.html
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
       - id: deployment

@@ -2,7 +2,7 @@ const test = require("node:test"), assert = require("node:assert");
 const SM = require("../site/match.js"), { I18N } = require("../site/i18n.js");
 const fs = require("fs"), path = require("path");
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, "../site/data/scholarships.json"), "utf8")).scholarships;
-const P = { level: "bachelor", semester: 3, field: "business", gpa: "1.7", nat: "de", english: "c1", dest: ["germany", "abroad"], exp: ["engagement"], uni: "tum", income: "unknown", denom: "none" };
+const P = { level: "bachelor", semester: 3, field: "business", gpa: "1.7", nat: "de", english: "c1", dest: ["germany", "abroad"], exp: ["engagement"], state: "bavaria", income: "unknown", denom: "none" };
 const S = o => ({ id: "x", name: "X", levels: ["bachelor"], nationality: ["any"], fields: ["any"], destination: "germany", selectivity: 3, ...o });
 
 test("hard requirements make a programme not eligible", () => {
@@ -13,7 +13,7 @@ test("hard requirements make a programme not eligible", () => {
   assert.equal(SM.evaluate(S({ denomination: ["jewish"] }), { ...P, denom: "jewish" }).ok, true);
   assert.equal(SM.evaluate(S({ first_gen_only: true }), P).ok, false);
   assert.equal(SM.evaluate(S({ first_gen_only: true }), { ...P, firstGen: true }).ok, true);
-  assert.equal(SM.evaluate(S({ state: "bavaria" }), { ...P, uni: "germany" }).ok, false);
+  assert.equal(SM.evaluate(S({ state: "bavaria" }), { ...P, state: "berlin" }).ok, false);
   assert.equal(SM.evaluate(S({ state: "bavaria" }), P).ok, true);
   assert.equal(SM.evaluate(S({ max_semester: 2 }), P).ok, false);
 });
@@ -34,7 +34,7 @@ test("scores stay within 0..100 and monotonic in selectivity", () => {
 });
 test("every reason and verdict key has English and German text", () => {
   const keys = new Set();
-  for (const s of data) for (const p of [P, { ...P, level: "phd", nat: "noneu", gpa: "3.5", firstGen: true, vocational: true, denom: "catholic", uni: "none", age: 30 }])
+  for (const s of data) for (const p of [P, { ...P, level: "phd", nat: "noneu", gpa: "3.5", firstGen: true, vocational: true, denom: "catholic", state: "none", age: 30 }])
     { const e = SM.evaluate(s, p); keys.add(e.verdict.key); e.why.forEach(w => keys.add(w.k)); }
   for (const k of keys) for (const l of ["en", "de"]) assert.ok(I18N[l][k], l + " missing " + k);
   assert.deepEqual(Object.keys(I18N.en).sort(), Object.keys(I18N.de).sort());

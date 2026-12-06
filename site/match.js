@@ -27,11 +27,9 @@
     if (s.first_gen_only) { if (p.firstGen) add("w_firstgen_ok", "y", 10); else bad("w_firstgen_no"); }
     if (s.vocational_only) { if (p.vocational) add("w_voc_ok", "y", 8); else bad("w_voc_no"); }
     if (s.max_semester && p.semester > s.max_semester) bad("w_maxsem_no", { n: s.max_semester });
-    if (s.state === "bavaria") { if (p.uni === "tum" || p.uni === "bavaria") add("w_bavaria_ok", "y", 4); else bad("w_bavaria_no"); }
-    if (s.university === "tum") {
-      if (p.uni === "tum") add("w_tum_ok", "y", 3);
-      else if (s.university_only) bad("w_tum_no");
-      else add("w_tum_note", "m", 0);
+    if (s.state) {
+      const ps = (p.state && p.state !== "none" ? p.state : "") || (p.uni === "tum" || p.uni === "bavaria" ? "bavaria" : "");   // old profiles used "uni"
+      if (ps === s.state) add("w_state_ok", "y", 4, { st: s.state }); else bad("w_state_no", { st: s.state });
     }
 
     // grade: soft guidelines never exclude

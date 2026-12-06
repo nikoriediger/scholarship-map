@@ -9,14 +9,12 @@ fields:
 - any
 nationality:
 - any
-university: tum
 selectivity: 2
 amount: Travel + monthly lump sum for stays up to 6 months
-summary: University-run grant for study or research stays abroad, up to 6 months, monthly flat rate by
-  destination country.
-url: https://www.global.tum.de/global/promos-faq
+summary: DAAD-funded grant for self-organised study or research stays abroad outside Erasmus+, awarded
+  by your own university (amount is a one-time rate by destination; rules vary by university).
+url: https://www.daad.de/de/infos-services-fuer-hochschulen/weiterfuehrende-infos-zu-daad-foerderprogrammen/promos/
 deadline: null
-deadline_note: 'TUM PROMOS has two dates for stays from March to August: 30 Nov and 30 Apr (year not stated);
-  cannot be combined with DAAD, Erasmus+ or Studienstiftung funding'
+deadline_note: Application and deadlines are set by your university's international office; ask there
 status: unverified
-last_checked: '2026-12-06'
+last_checked: null
