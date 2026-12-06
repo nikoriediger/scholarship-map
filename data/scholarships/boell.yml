@@ -1,0 +1,27 @@
+id: boell
+name: Heinrich-Böll-Stiftung
+provider: Political foundation (Greens-affiliated)
+destination: germany
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+min_grade: 2.0
+grade_soft: true
+values:
+- engagement
+- international
+selectivity: 4
+amount: Up to €992/month (BAföG-based) + €300 study-cost allowance
+summary: 'Priority for BAföG recipients and first-generation academics. Reports say Master applications
+  may no longer be accepted from 1 Mar 2027: check before applying.'
+url: https://www.boell.de/de/stipendium-studium
+deadline: '2027-03-01'
+deadline_note: 'Spring round 15 Jan to 1 Mar 2027, autumn round 15 Jul to 1 Sep 2027. Domestic students:
+  up to the 3rd semester of a first degree'
+status: verified
+last_checked: '2026-12-06'

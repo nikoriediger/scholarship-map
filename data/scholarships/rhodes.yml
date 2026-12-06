@@ -1,0 +1,27 @@
+id: rhodes
+name: Rhodes Scholarship (Oxford)
+provider: Rhodes Trust
+destination: abroad
+levels:
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+min_grade: 1.3
+grade_soft: true
+values:
+- leadership
+- engagement
+- sport
+- research
+lang_req: en
+selectivity: 5
+amount: Full funding at Oxford
+summary: Extremely selective, character and leadership count as much as grades.
+url: https://www.rhodeshouse.ox.ac.uk/scholarships/apply/germany
+deadline: null
+deadline_note: 2027 Germany round closed 2026-09-10; next round not published yet
+status: verified
+last_checked: '2026-12-06'

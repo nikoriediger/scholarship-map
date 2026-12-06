@@ -1,0 +1,27 @@
+id: sdw
+name: Stiftung der Deutschen Wirtschaft (sdw)
+provider: sdw
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- eu
+min_grade: 2.0
+grade_soft: true
+values:
+- entrepreneurship
+- leadership
+- engagement
+- internship
+selectivity: 4
+amount: Mentoring, seminars, internships; financial support often possible
+summary: 'Studienförderwerk Klaus Murmann: for German students, and foreign students who qualify for BAföG.
+  Volunteer engagement is valued and must be documented in the portal.'
+url: https://www.sdw.org/foerderung/studienfoerderwerk-klaus-murmann/bewerbung/
+deadline: '2027-03-02'
+deadline_note: Application phase 11 Jan to 2 Mar 2027 (13:00 CET); selection days Sep/Oct 2027
+status: verified
+last_checked: '2026-12-06'

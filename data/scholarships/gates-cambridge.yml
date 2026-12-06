@@ -1,0 +1,27 @@
+id: gates-cambridge
+name: Gates Cambridge
+provider: Gates Cambridge Trust
+destination: abroad
+levels:
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+min_grade: 1.3
+grade_soft: true
+values:
+- leadership
+- engagement
+- research
+lang_req: en
+selectivity: 5
+amount: Full funding at Cambridge
+summary: Linked to the Cambridge application deadline, strong social-impact focus.
+url: https://www.gatescambridge.org/apply/timeline/
+deadline: '2026-12-08'
+deadline_note: 'Or 2027-01-06 depending on course: check the Course Funding Deadline in Cambridge''s course
+  directory'
+status: verified
+last_checked: '2026-12-06'

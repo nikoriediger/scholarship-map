@@ -1,0 +1,23 @@
+id: joachim-herz
+name: 'Joachim Herz Stiftung: Add-on Fellowships (Interdisciplinary Science and Transfer)'
+provider: Joachim Herz Stiftung
+destination: germany
+levels:
+- phd
+fields:
+- business
+- stem
+nationality:
+- any
+values:
+- research
+- leadership
+selectivity: 3
+amount: Up to €15,000 over two years
+summary: Now for doctoral candidates, postdocs and junior professors in Germany (business, economics,
+  life sciences, materials science). Not for Bachelor or Master students.
+url: https://www.joachim-herz-stiftung.de/en/research/add-on-fellowships-for-interdisciplinary-science-and-transfer
+deadline: null
+deadline_note: Next call expected spring 2027, dates not published (2026 call ran 12 Jan to 22 Mar)
+status: verified
+last_checked: '2026-12-06'

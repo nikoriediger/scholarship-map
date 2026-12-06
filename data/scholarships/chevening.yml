@@ -1,0 +1,25 @@
+id: chevening
+name: Chevening (UK)
+provider: UK government
+destination: abroad
+levels:
+- master
+fields:
+- any
+nationality:
+- any
+values:
+- leadership
+- internship
+- engagement
+lang_req: en
+selectivity: 5
+amount: Fully funded one-year Master in the UK
+summary: One-year UK Master, fully funded. Germany is eligible. Needs about 2 years (2,800 hours) of work
+  experience after your bachelor, offer from one of 3 chosen UK courses.
+url: https://www.chevening.org/scholarships/application-timeline/
+deadline: null
+deadline_note: 2027/28 round closed Oct 2026; next round likely opens Aug 2027. Needs ~2 years (2,800
+  h) work experience, incl. voluntary and internships
+status: verified
+last_checked: '2026-12-06'

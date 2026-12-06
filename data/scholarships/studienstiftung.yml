@@ -1,0 +1,29 @@
+id: studienstiftung
+name: Studienstiftung des deutschen Volkes
+provider: Studienstiftung
+destination: germany
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- eu
+min_grade: 1.7
+grade_soft: true
+values:
+- leadership
+- engagement
+- international
+selectivity: 5
+amount: Up to ~€934/month (need-based part) + €300 flat + ideal support
+summary: 'Germany''s most prestigious merit program. Self-application (cognitive test, no school grades)
+  is only for full-time undergraduates in semester 1 or 2 who were never in a selection. Other routes:
+  nomination by school or university.'
+url: https://www.studienstiftung.de/infos-fuer-studierende/bewerbung-und-auswahl/selbstbewerbung/
+deadline: '2027-02-11'
+deadline_note: 'Self-application only in 1st or 2nd semester: registration 7 Jan to 11 Feb 2027, cognitive
+  test Feb/Mar. Later: nomination by your university'
+status: verified
+last_checked: '2026-12-06'

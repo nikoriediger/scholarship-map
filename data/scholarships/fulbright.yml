@@ -1,0 +1,28 @@
+id: fulbright
+name: Fulbright (study in the USA)
+provider: Fulbright Commission
+destination: abroad
+levels:
+- master
+- phd
+fields:
+- any
+nationality:
+- de
+min_grade: 1.5
+grade_soft: true
+values:
+- leadership
+- engagement
+- international
+- research
+lang_req: en
+selectivity: 5
+amount: Partial to full funding for a US Master or PhD
+summary: 1 to 2 semester Master-level study stay in the USA for German students. Funding roughly USD 14k
+  for 4 months up to USD 31k (university pages, unconfirmed).
+url: https://www.fulbright.de/stipendien/programm/studienstipendium-uni-und-haw
+deadline: null
+deadline_note: 2027/28 round closed 2026-09-01 (per university pages); next call not published yet
+status: unverified
+last_checked: null

@@ -1,0 +1,22 @@
+id: auslands-bafoeg
+name: Auslands-BAföG
+provider: Federal government
+destination: abroad
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- eu
+need_based: true
+selectivity: 1
+amount: BAföG rate + tuition grant up to €5,600 for one year + travel supplements (€250 in Europe, €500
+  elsewhere)
+summary: Often available for stays abroad even when regular BAföG is not, since income thresholds are
+  higher.
+url: https://www.xn--bafg-7qa.de/bafoeg/de/das-bafoeg-alle-infos-auf-einen-blick/europa-oder-der-rest-der-welt/europa-oder-der-rest-der-welt_node.html
+deadline: null
+deadline_note: 'Rolling: apply well ahead (often about 6 months before departure) at the competent office'
+status: unverified
+last_checked: '2026-12-06'

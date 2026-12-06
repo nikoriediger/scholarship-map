@@ -1,0 +1,21 @@
+id: bafoeg
+name: BAföG
+provider: Federal government
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- eu
+need_based: true
+selectivity: 1
+amount: Up to €992/month (50% grant, 50% interest-free loan); increase planned from April 2027
+summary: Need-based state support, independent of grades. Amounts as of WS 2026/27, a reform raising the
+  rates is still in parliament.
+url: https://www.bmftr.bund.de/DE/Forschung/AkademischeLaufbahn/Studium/Finanzierung/Bafoeg/bafoeg.html
+deadline: null
+deadline_note: 'Rolling: apply before semester start, funding starts in the month of application'
+status: unverified
+last_checked: '2026-12-06'

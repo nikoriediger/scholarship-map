@@ -1,0 +1,27 @@
+id: fes
+name: Friedrich-Ebert-Stiftung
+provider: Political foundation (SPD-affiliated)
+destination: germany
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+min_grade: 2.0
+grade_soft: true
+values:
+- engagement
+- need
+selectivity: 4
+amount: Up to €855/month (parental-income based) + €300 study-cost allowance
+summary: Requires above-average performance, social-democratic values and social or political engagement.
+  German passport holders, Bildungsinländer and refugees.
+url: https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-deutsche-und-bildungsinlaender-innen-sowie-gefluechtete
+deadline: '2027-04-30'
+deadline_note: 'Study grants: 31 Oct and 30 Apr each year, 23:59. Bachelor: at the latest 3 semesters
+  before the end of standard study time'
+status: verified
+last_checked: '2026-12-06'

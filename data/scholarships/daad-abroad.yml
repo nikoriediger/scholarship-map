@@ -1,0 +1,26 @@
+id: daad-abroad
+name: DAAD Master scholarship abroad (2027/28)
+provider: DAAD
+destination: abroad
+levels:
+- master
+fields:
+- any
+nationality:
+- eu
+values:
+- international
+- engagement
+lang_req: en
+selectivity: 4
+amount: Monthly rate by country + travel and insurance allowance, tuition support
+summary: 1 to 2 study years abroad for a Master's degree, academic fields only. Monthly rate by country
+  plus travel allowance, insurance and tuition subsidy on request. Needs a finished Bachelor, usually
+  not older than 5 years. Bachelor-level year abroad programmes not yet checked.
+url: https://www2.daad.de/ausland/studieren/stipendium/de/70-stipendien-finden-und-bewerben/?detail=57503584
+deadline: '2027-02-18'
+deadline_note: 'Deadlines depend on host region. Still open: 18 Feb 2027 (Australia, NZ, Japan, Korea,
+  South/Southeast Asia, Oceania) and 17 Mar 2027 (Latin America, Africa, MENA). Most European and North
+  American deadlines have passed'
+status: verified
+last_checked: '2026-12-06'

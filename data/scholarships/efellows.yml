@@ -1,0 +1,26 @@
+id: efellows
+name: e-fellows.net
+provider: e-fellows.net
+destination: germany
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+min_grade: 2.5
+grade_soft: true
+values:
+- internship
+- leadership
+selectivity: 2
+amount: Free network, discounts and mentoring, no cash
+summary: Career network and benefits programme for all fields, not a monthly stipend. Selection looks
+  at academic performance, internships and time abroad, and engagement.
+url: https://www.e-fellows.net/online-stipendium
+deadline: null
+deadline_note: No closing date stated; rolling, reply within about 3 weeks
+status: verified
+last_checked: '2026-12-06'

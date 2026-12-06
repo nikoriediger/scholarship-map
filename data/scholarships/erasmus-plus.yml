@@ -1,0 +1,22 @@
+id: erasmus-plus
+name: Erasmus+ study or traineeship
+provider: EU
+destination: europe
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+selectivity: 2
+amount: Roughly €350 to €600/month depending on target country
+summary: Exchange semester in Europe via TUM partner universities; choose up to 4 partners, one application
+  per semester.
+url: https://www.global.tum.de/erasmusstudium
+deadline: '2027-01-12'
+deadline_note: TUM window 1 Dec 2026 to 12 Jan 2027, noon, for WS 2027/28 and SS 2028. TUM School of Management
+  applies through its own school system, check its deadline
+status: verified
+last_checked: '2026-12-06'

@@ -1,0 +1,29 @@
+name: Weekly source check
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # Mondays 05:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      # Cheap: hash every official page. The model is only called for pages that changed
+      # (and only when the ANTHROPIC_API_KEY secret is set).
+      - run: python scripts/check_sources.py --propose
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: python scripts/build.py
+      - uses: peter-evans/create-pull-request@v6
+        with:
+          branch: bot/source-check
+          title: "Weekly source check"
+          commit-message: "data: weekly source check"
+          body-path: check-report.md
+          labels: data, bot

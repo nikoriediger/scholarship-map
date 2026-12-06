@@ -1,0 +1,27 @@
+id: eliteakademie
+name: Bayerische EliteAkademie
+provider: Bavarian business
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- any
+min_grade: 2.0
+grade_soft: true
+values:
+- leadership
+- entrepreneurship
+- engagement
+selectivity: 4
+amount: Leadership program (no cash grant, strong network)
+summary: Leadership program for students at Bavarian universities (Bachelor, Master, PhD, all fields),
+  apply from 3rd semester. No stated minimum grade, selection on personal qualities.
+url: https://www.eliteakademie.de/bewerbung
+deadline: '2026-12-20'
+deadline_note: Portal for the 29th cohort closes 20 Dec (page gives no year, inferred 2026). Programme
+  is in German
+status: unverified
+last_checked: '2026-12-06'

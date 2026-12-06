@@ -1,0 +1,28 @@
+id: maxweber
+name: Max Weber-Programm Bayern
+provider: Free State of Bavaria
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- any
+min_grade: 1.7
+grade_soft: true
+values:
+- engagement
+- leadership
+selectivity: 4
+amount: Mentoring, seminars, funding for stays abroad
+summary: 'Bavarian state program (run with the Studienstiftung) for students at Bavarian universities:
+  from 3rd semester, at least 2 standard semesters left, max age 22 at funding start (exceptions possible).
+  No numeric grade cutoff, exam boards nominate their top 3%. About 200 scholarships a year.'
+url: https://www.elitenetzwerk.bayern.de/en/home/funding-programs/max-weber-program/from-study-to-scholarship
+deadline: null
+deadline_note: 'Self-application deadline 1 Nov 2026 has passed; next date not published (previous cycle:
+  1 Nov). Nominated candidates send documents by 15 Jan'
+status: verified
+last_checked: '2026-12-06'
+min_semester: 3
