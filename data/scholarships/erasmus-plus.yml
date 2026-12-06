@@ -11,12 +11,12 @@ fields:
 nationality:
 - any
 selectivity: 2
-amount: Roughly €350 to €600/month depending on target country
+amount: Grant amount set by your university / national agency (not stated on official page)
 summary: EU grant for a study semester or traineeship in another European country via your own university's
   Erasmus+ partnerships. Apply through your university's international office.
 url: https://erasmus-plus.ec.europa.eu/
 deadline: null
 deadline_note: Set by each university's international office, usually 6 to 12 months before the stay (check
   yours)
-status: unverified
-last_checked: null
+status: verified
+last_checked: '2026-12-06'

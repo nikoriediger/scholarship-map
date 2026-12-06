@@ -19,8 +19,8 @@ summary: Supports study stays of at least 4 months (or research internships of a
   Bavarian and French universities, for students enrolled at a Bavarian or French university. Not for
   company internships or third countries.
 url: https://www.bayern-france.org/de/foerderung/unsere-foerderprogramme/studierende/
-deadline: '2027-04-15'
-deadline_note: 'Recurring dates: 15 April (for the next winter semester) and 15 November (for the next
-  summer semester); year inferred'
-status: unverified
-last_checked: null
+deadline: null
+deadline_note: 'Recurring dates: 15 April (for the following winter semester) and 15 November (for the
+  following summer semester); page names no year'
+status: verified
+last_checked: '2026-12-06'

@@ -10,18 +10,17 @@ fields:
 nationality:
 - any
 min_grade: 2.4
-grade_soft: false
+grade_soft: true
 values:
 - engagement
 - leadership
 selectivity: 3
 amount: €300/month for at least 2 semesters
-summary: '€300/month (half federal, half private funder). Minimum grade 2.4 (school-leaving grade or study
-  average), exceptions for illness or caregiving. Selection: academics 60%, engagement 20%, social criteria
-  15%, work and awards 5%. Not for students past standard study time or with 30+ €/month of other merit
-  funding.'
+summary: €300/month (half federal, half private funder) for talented, high-achieving students at German
+  public and state-recognised universities, all nationalities; apply directly at your own university.
+  Grade threshold and selection are set by each university (e.g. TUM requires 2.4).
 url: https://www.deutschlandstipendium.de/
 deadline: null
 deadline_note: Each university runs its own call (often in spring or summer); apply at your own university
-status: unverified
-last_checked: null
+status: verified
+last_checked: '2026-12-06'

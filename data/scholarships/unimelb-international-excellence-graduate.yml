@@ -12,11 +12,12 @@ values:
 - international
 lang_req: en
 selectivity: 3
-amount: 20% fee remission
+amount: 20% tuition fee remission for the length of the course (at least 180 awards)
 summary: Automatic-consideration fee remission for high-achieving international students starting a coursework
   Master from 2027. No application needed; cannot be combined with other fee sponsorship.
 url: https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-graduate
 deadline: null
-deadline_note: Considered automatically on admission; no date read
-status: unverified
-last_checked: null
+deadline_note: 'No application: considered automatically with your Master''s application; offer outcome
+  within 5 working days of a course offer'
+status: verified
+last_checked: '2026-12-06'

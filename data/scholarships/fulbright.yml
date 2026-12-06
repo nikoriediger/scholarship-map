@@ -4,7 +4,6 @@ provider: Fulbright Commission
 destination: abroad
 levels:
 - master
-- phd
 fields:
 - any
 nationality:
@@ -18,11 +17,12 @@ values:
 - research
 lang_req: en
 selectivity: 5
-amount: Partial to full funding for a US Master or PhD
-summary: 1 to 2 semester Master-level study stay in the USA for German students. Funding roughly USD 14k
-  for 4 months up to USD 31k (university pages, unconfirmed).
+amount: '4-month stay: USD 13,800; 9-month stay: USD 31,000; plus J-1 visa, insurance, seminar'
+summary: Master-level study stay (non-degree or Master's) at a US university for German citizens, at least
+  4 months, top 20% of cohort, Bachelor's required. PhD-related programmes are excluded.
 url: https://www.fulbright.de/stipendien/programm/studienstipendium-uni-und-haw
 deadline: null
-deadline_note: 2027/28 round closed 2026-09-01 (per university pages); next call not published yet
-status: unverified
-last_checked: null
+deadline_note: Deadline for stays starting 2027 has passed; call for stays starting 2028 expected to be
+  published in spring 2027
+status: verified
+last_checked: '2026-12-06'

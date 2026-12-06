@@ -15,12 +15,12 @@ values:
 - research
 lang_req: en
 selectivity: 4
-amount: £15,000 towards tuition; one award for Germany
+amount: £15,000 towards tuition fees (5 awards)
 summary: One-year award for German applicants (among five countries) for 2027/28 postgraduate entry at
   Imperial. Needs Overseas fee status. Only one award for Germany, so very competitive.
 url: https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/great---imperial-college-london-scholarship-20272028.php
-deadline: null
-deadline_note: 'A search summary showed 6 Jan 2027 but the page could not be read: check the official
-  page'
-status: unverified
-last_checked: null
+deadline: '2027-01-06'
+deadline_note: Apply for an eligible one-year on-campus Master's by 6 Jan 2027 and get an offer by 3 Mar
+  2027; open to passport holders of Germany, Ghana, Italy, Spain or the USA
+status: verified
+last_checked: '2026-12-06'

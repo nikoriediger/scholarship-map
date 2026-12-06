@@ -13,11 +13,11 @@ values:
 - international
 - leadership
 selectivity: 3
-amount: Typically from about USD 30,000, depends on district (not confirmed)
-summary: Funding for graduate study abroad in Rotary's areas of focus (peace, health, economic development).
-  You apply through a local Rotary club or district that must sponsor you; not every district offers it.
+amount: Varies by sponsoring Rotary district and club; lasts 1 to 4 years
+summary: Rotary global grants fund graduate study abroad in one of Rotary's seven areas of focus (e.g.
+  peace, health, water, education, economy, environment). You apply through a local Rotary club or district.
 url: https://www.rotary.org/en/our-programs/scholarships
 deadline: null
-deadline_note: Rolling, set per district (3 to 6 months before studies start)
-status: unverified
-last_checked: null
+deadline_note: Set by your local Rotary club and district; contact a club well before your studies start
+status: verified
+last_checked: '2026-12-06'

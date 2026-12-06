@@ -5,6 +5,7 @@ destination: germany
 levels:
 - bachelor
 - master
+- phd
 fields:
 - any
 nationality:

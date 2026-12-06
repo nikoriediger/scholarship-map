@@ -5,6 +5,7 @@ destination: abroad
 levels:
 - bachelor
 - master
+- phd
 fields:
 - any
 nationality:
@@ -16,5 +17,5 @@ summary: DAAD-funded grant for self-organised study or research stays abroad out
 url: https://www.daad.de/de/infos-services-fuer-hochschulen/weiterfuehrende-infos-zu-daad-foerderprogrammen/promos/
 deadline: null
 deadline_note: Application and deadlines are set by your university's international office; ask there
-status: unverified
-last_checked: null
+status: verified
+last_checked: '2026-12-06'

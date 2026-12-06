@@ -5,7 +5,7 @@ destination: europe
 levels:
 - master
 fields:
-- stem
+- any
 nationality:
 - any
 min_grade: 1.5

@@ -5,13 +5,12 @@ destination: germany
 levels:
 - bachelor
 - master
-- phd
 fields:
 - any
 nationality:
-- any
-min_grade: 2.0
-grade_soft: true
+- de
+min_grade: null
+grade_soft: null
 values:
 - engagement
 - need
@@ -20,8 +19,9 @@ amount: Up to €855/month (parental-income based) + €300 study-cost allowance
 summary: Requires above-average performance, social-democratic values and social or political engagement.
   German passport holders, Bildungsinländer and refugees.
 url: https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-deutsche-und-bildungsinlaender-innen-sowie-gefluechtete
-deadline: '2027-04-30'
-deadline_note: 'Study grants: 31 Oct and 30 Apr each year, 23:59. Bachelor: at the latest 3 semesters
-  before the end of standard study time'
+deadline: null
+deadline_note: 'Study grants: deadlines 31 Oct (winter semester start) and 30 Apr (summer semester start);
+  page gives no year. Bachelor: at the latest 3 semesters before end of standard study time. PhD has a
+  separate programme'
 status: verified
 last_checked: '2026-12-06'

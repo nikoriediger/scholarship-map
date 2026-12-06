@@ -16,11 +16,12 @@ values:
 - leadership
 lang_req: en
 selectivity: 5
-amount: Full funding (course fees plus living grant), exact amount not confirmed
+amount: Full course fees plus a living grant of at least £20,780 per year (2025/26 rate)
 summary: 'Highly competitive merit scholarships for Oxford Master and DPhil students. No separate application:
   applicants who meet their course''s December or January funding deadline are considered automatically.'
 url: https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants
 deadline: null
-deadline_note: Depends on the course (December or January funding deadline); check the course page
-status: unverified
-last_checked: null
+deadline_note: 'No separate application: apply for a new Master''s or DPhil by the December or January
+  funding deadline of your course and you are considered automatically'
+status: verified
+last_checked: '2026-12-06'

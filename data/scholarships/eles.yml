@@ -22,7 +22,8 @@ amount: €300/month study-cost allowance + up to €855 BAföG-based support, p
 summary: For talented, engaged JEWISH students at recognised universities in Germany, the EU or Switzerland,
   with an ideational programme. Bachelor applicants need at least 4 semesters left, Master at least 3.
 url: https://eles-studienwerk.de/foerderung/studierendenfoerderung/
-deadline: '2027-04-30'
-deadline_note: Windows 1-30 April and 1-31 October (usually); 2027 date inferred from the stated rule
-status: unverified
-last_checked: null
+deadline: null
+deadline_note: 'Usual windows: 1-31 October (for summer semester start) and 1-30 April (for winter semester
+  start), closing 16:00; page gives no year, so no dated deadline'
+status: verified
+last_checked: '2026-12-06'

@@ -10,8 +10,8 @@ fields:
 - other
 nationality:
 - any
-min_grade: 1.5
-grade_soft: true
+min_grade: null
+grade_soft: null
 values:
 - research
 - international
@@ -25,5 +25,5 @@ url: https://www.epfl.ch/education/master/master-excellence-fellowships
 deadline: null
 deadline_note: Page gives 15 December (external applicants) and 31 January (EPFL students) without a year;
   later applications are not considered. Check the live page for the current year
-status: unverified
-last_checked: null
+status: verified
+last_checked: '2026-12-06'

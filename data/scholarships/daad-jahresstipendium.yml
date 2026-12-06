@@ -9,13 +9,12 @@ fields:
 - any
 nationality:
 - eu
-min_grade: 2.0
-grade_soft: true
+min_grade: null
+grade_soft: null
 values:
 - international
 selectivity: 3
-amount: Monthly rate by host country, travel allowance, insurance, optional tuition subsidy (typically
-  up to €2,500)
+amount: Monthly rate by host country, travel allowance, insurance, tuition subsidy up to a cap
 summary: One academic year abroad for students at German universities (Bachelor from the 2nd semester,
   Master). All subjects, no work-experience rule. Single semesters, pure language courses and thesis-only
   stays are not funded. Erasmus+ countries and the UK are excluded.

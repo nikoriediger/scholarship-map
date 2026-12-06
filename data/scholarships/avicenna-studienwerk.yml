@@ -22,7 +22,8 @@ summary: For talented, socially engaged MUSLIM students (non-Muslims with a clea
   can be considered) at German universities. At least 4 semesters of standard study time must remain;
   German C1 required.
 url: https://www.avicenna-studienwerk.de/stipendium/
-deadline: '2027-04-01'
-deadline_note: Fixed deadlines 1 April and 1 October; 2027 date derived from the recurring rule
-status: unverified
-last_checked: null
+deadline: null
+deadline_note: Fixed deadlines 1 April (for following winter semester) and 1 October (for following summer
+  semester); page names no year and portal currently closed
+status: verified
+last_checked: '2026-12-06'

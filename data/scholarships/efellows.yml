@@ -10,8 +10,8 @@ fields:
 - any
 nationality:
 - any
-min_grade: 2.5
-grade_soft: true
+min_grade: null
+grade_soft: null
 values:
 - internship
 - leadership

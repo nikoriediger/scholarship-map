@@ -20,8 +20,8 @@ amount: Up to €855/month + €300 study-cost allowance
 summary: Church membership is NOT required. Needs proof of volunteering or social engagement. EU or Swiss
   citizens, or eligible under §8 BAföG.
 url: https://www.evstudienwerk.de/stipendium/studium/bewerbung/
-deadline: '2027-01-15'
-deadline_note: 'Study scholarship: winter period 1 Oct to 15 Jan, summer period 1 Apr to 15 Jul. At most
-  3 completed semesters; first come, first served in preselection'
+deadline: null
+deadline_note: 'Study scholarship application periods: 1 Oct to 15 Jan (24:00) and 1 Apr to 15 Jul (24:00);
+  page gives no year. Places in preselection first come, first served.'
 status: verified
 last_checked: '2026-12-06'

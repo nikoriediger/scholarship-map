@@ -2,15 +2,21 @@ id: daad-doctoral-programmes-germany
 name: DAAD Doctoral Programmes in Germany
 provider: DAAD (funded by the German Federal Foreign Office)
 destination: germany
-levels: [phd]
-fields: [any]
-nationality: [nonde]
-values: [research]
+levels:
+- phd
+fields:
+- any
+nationality:
+- nonde
+values:
+- research
 selectivity: 4
 amount: €1,400/month plus insurance, travel and research allowance (up to 4 years)
-summary: For above-average graduates to do a doctorate in Germany, individually or in a structured programme. Research stays abroad can be funded up to a quarter of the time. Eligible countries are listed on the DAAD page.
+summary: For above-average graduates to do a doctorate in Germany, individually or in a structured programme.
+  Research stays abroad can be funded up to a quarter of the time. Eligible countries are listed on the
+  DAAD page.
 url: https://www.daad.de/go/en/stipa57135739
 deadline: null
 deadline_note: Funding must begin in 2027; deadline and eligible countries are on the DAAD page
-status: unverified
-last_checked: null
+status: verified
+last_checked: '2026-12-06'

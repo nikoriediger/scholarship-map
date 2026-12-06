@@ -21,8 +21,8 @@ amount: €992/month + €300 study-cost allowance (German basic funding)
 summary: FDP membership not required. Two academic references. First degrees only (Bachelor plus consecutive
   Master counts as one). Funding generally excluded if you changed subject after the 3rd semester.
 url: https://www.freiheit.org/de/stipendium
-deadline: '2027-04-30'
-deadline_note: Application windows 1-30 Apr and 1-31 Oct, no extension. Latest point is generally the
-  third-last semester
+deadline: null
+deadline_note: Application windows 1-30 Apr and 1-31 Oct (23:59), no extension; page gives no year. Non-EU
+  applicants only for full-time Master's/PhD in Germany
 status: verified
 last_checked: '2026-12-06'

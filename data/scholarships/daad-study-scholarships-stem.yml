@@ -2,14 +2,20 @@ id: daad-study-scholarships-stem
 name: DAAD Study Scholarships for STEM Master's
 provider: DAAD (German Federal Foreign Office)
 destination: germany
-levels: [master]
-fields: [stem]
-nationality: [noneu]
+levels:
+- master
+fields:
+- stem
+nationality:
+- noneu
 selectivity: 4
 amount: €992/month plus insurance, travel and study allowances (10 to 24 months)
-summary: For high-achieving graduates from developing and emerging countries to do a full tuition-free STEM Master's (maths, computer science, natural sciences, engineering) in Germany. Cannot apply if you already hold a Master's.
+summary: For high-achieving graduates from developing and emerging countries to do a full tuition-free
+  STEM Master's (maths, computer science, natural sciences, engineering) in Germany. Cannot apply if you
+  already hold a Master's.
 url: https://www.daad.de/go/en/stipa57742130
 deadline: null
-deadline_note: Only for study programmes starting in winter term 2027/28; check the DAAD page for the deadline for your country
+deadline_note: Only for study programmes starting in winter term 2027/28; check the DAAD page for the
+  deadline for your country
 status: verified
 last_checked: '2026-12-06'

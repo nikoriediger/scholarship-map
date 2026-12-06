@@ -11,8 +11,8 @@ fields:
 - other
 nationality:
 - eu
-min_grade: 1.7
-grade_soft: true
+min_grade: null
+grade_soft: null
 values:
 - engagement
 - leadership

@@ -14,7 +14,7 @@ values:
 - leadership
 - international
 - engagement
-need_based: false
+need_based: true
 lang_req: en
 selectivity: 4
 amount: 100% of tuition fees (no living costs)
