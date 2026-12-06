@@ -58,16 +58,19 @@
     if (hitD) add("w_dest_ok", "y", 5); else add("w_dest_no", "m", -8, { d });
 
     const comp = s.selectivity || 3;
-    const eff = Math.max(0, Math.min(100, fit - (comp - 1) * 7));
-    return { s, ok, comp, fit: Math.max(0, Math.min(100, fit)), eff: Math.round(eff), stars: Math.max(1, Math.round(eff / 20)), verdict: verdictOf(ok, eff, comp), why };
+    const raw = Math.round(Math.max(0, Math.min(100, fit - (comp - 1) * 7)));
+    // shown score: very selective programmes are capped so colour, number and wording always agree
+    const eff = Math.min(raw, comp >= 5 ? 30 : comp === 4 ? 65 : 100);
+    return { s, ok, comp, fit: Math.max(0, Math.min(100, fit)), raw, eff, stars: Math.max(1, Math.round(eff / 20)), verdict: verdictOf(ok, eff, comp, raw), why };
   }
 
-  // honest wording: highly selective programmes can never read better than "long shot"
-  function verdictOf(ok, eff, comp) {
+  // one scale for number, ring colour and wording: >=66 strong (green), 46-65 realistic (blue), 31-45 possible (amber), below: long shot (grey)
+  function verdictOf(ok, score, comp, raw) {
     if (!ok) return { key: "v_no", tone: "no" };
-    if (comp >= 5) return eff >= 46 ? { key: "v_long", tone: "long" } : { key: "v_vlong", tone: "long" };
-    if (comp === 4) return eff >= 66 ? { key: "v_real", tone: "real" } : eff >= 46 ? { key: "v_poss", tone: "possible" } : { key: "v_long", tone: "long" };
-    return eff >= 66 ? { key: "v_strong", tone: "strong" } : eff >= 46 ? { key: "v_real", tone: "real" } : { key: "v_poss", tone: "possible" };
+    if (score >= 66) return { key: "v_strong", tone: "strong" };
+    if (score >= 46) return { key: "v_real", tone: "real" };
+    if (score >= 31) return { key: "v_poss", tone: "possible" };
+    return { key: comp >= 5 && (raw == null ? score : raw) < 46 ? "v_vlong" : "v_long", tone: "long" };
   }
 
   // "start here": eligible, not a very long shot, deadline not passed; prefer fit, near deadlines and real money

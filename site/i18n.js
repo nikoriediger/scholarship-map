@@ -6,6 +6,7 @@ const I18N = {
     built: "Data built {d}", lang_btn: "DE", theme_dark: "☾ Dark", theme_light: "☀ Light",
     tab_matches: "Matches", tab_deadlines: "Deadlines", tab_landscape: "Map", tab_tracker: "My list", tab_profile: "Profile", tab_contribute: "Add",
     more_title: "Looking for more?", more_text: "No single open database covers every scholarship worldwide. This map is a curated, checked starting point; these larger directories list many more (their terms apply):",
+    ring_key: "Ring = your score: green 66+, blue 46 to 65, amber 31 to 45, grey below. Very selective programmes are capped (max 65 for hard, 30 for the hardest) because winning them is never a sure thing.",
     en_only: "Programme descriptions are in English for now.",
     // options
     d_germany: "Germany", d_abroad: "Abroad", d_europe: "Europe", d_global: "Global",
@@ -84,6 +85,7 @@ const I18N = {
     built: "Daten vom {d}", lang_btn: "EN", theme_dark: "☾ Dunkel", theme_light: "☀ Hell",
     tab_matches: "Treffer", tab_deadlines: "Fristen", tab_landscape: "Karte", tab_tracker: "Meine Liste", tab_profile: "Profil", tab_contribute: "Neu",
     more_title: "Mehr gesucht?", more_text: "Keine einzelne offene Datenbank deckt alle Stipendien weltweit ab. Diese Karte ist ein kuratierter, geprüfter Einstieg; diese größeren Verzeichnisse listen viel mehr (es gelten deren Bedingungen):",
+    ring_key: "Ring = deine Punktzahl: grün ab 66, blau 46 bis 65, gelb 31 bis 45, grau darunter. Sehr selektive Programme sind gedeckelt (max. 65 bei schwer, 30 bei am schwersten), weil eine Zusage nie sicher ist.",
     en_only: "Die Programmbeschreibungen sind vorerst auf Englisch.",
     d_germany: "Deutschland", d_abroad: "Ausland", d_europe: "Europa", d_global: "Weltweit",
     lvl_bachelor: "Bachelor", lvl_master: "Master", lvl_phd: "Promotion",

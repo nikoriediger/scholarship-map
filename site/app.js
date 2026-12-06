@@ -169,7 +169,7 @@ function applyFilters(ev) {
   if (filt.savedOnly) list = list.filter(e => track[e.s.id]);
   if (q) list = list.filter(e => [e.s.name, e.s.provider, e.s.summary, e.s.amount].join(" ").toLowerCase().includes(q));
   const dl = e => { const d = daysLeft(e.s.deadline); return d == null || d < 0 ? 1e9 : d; };
-  const cmp = { fit: (a, b) => (b.ok - a.ok) || (b.eff - a.eff), deadline: (a, b) => (b.ok - a.ok) || (dl(a) - dl(b)) || (b.eff - a.eff), name: (a, b) => a.s.name.localeCompare(b.s.name) }[filt.sort];
+  const cmp = { fit: (a, b) => (b.ok - a.ok) || (b.eff - a.eff) || (b.raw - a.raw), deadline: (a, b) => (b.ok - a.ok) || (dl(a) - dl(b)) || (b.eff - a.eff) || (b.raw - a.raw), name: (a, b) => a.s.name.localeCompare(b.s.name) }[filt.sort];
   return list.sort(cmp);
 }
 const ckb = (lab, key) => h("label", { class: "chk" }, h("input", { type: "checkbox", checked: filt[key], onchange: e => { filt[key] = e.target.checked; render(); } }), lab);
@@ -185,6 +185,7 @@ function viewMatches() {
       [["fit", t("s_fit")], ["deadline", t("s_deadline")], ["name", t("s_name")]].map(([k, l]) => h("option", { value: k, selected: filt.sort === k }, l))),
     ckb(t("f_open"), "onlyOpen"), ckb(t("f_elig"), "hideIneligible"), ckb(t("f_ver"), "verified"), ckb(t("f_saved"), "savedOnly"),
     h("span", { class: "hint" }, t("f_count", { n: list.length, m: schols.length })))];
+  out.push(h("p", { class: "hint ringkey" }, t("ring_key")));
   if (isNaN(parseFloat(String(profile.gpa).replace(",", "."))))
     out.push(h("div", { class: "card hint" }, t("tip_grade")));
   const picks = SM.startHere(ev);
@@ -239,7 +240,7 @@ function viewLandscape() {
   const W = Math.max(300, Math.min(660, ($("#view").clientWidth || 660) - 40)), cx = W / 2, cy = W / 2, R = W / 2 - (W < 480 ? 24 : 34), ns = "http://www.w3.org/2000/svg";
   const dr = W < 480 ? 7 : 9;
   const mk = (tg, at, txt) => { const e = document.createElementNS(ns, tg); for (const [k, v] of Object.entries(at || {})) e.setAttribute(k, v); if (txt != null) e.textContent = txt; return e; };
-  const hi = Math.max(70, ...ev.map(e => e.eff)) + 4, lo = Math.min(...ev.map(e => e.eff), 40) - 4;   // spread dots over the real score range
+  const hi = Math.max(70, ...ev.map(e => e.raw)) + 4, lo = Math.min(...ev.map(e => e.raw), 40) - 4;   // spread dots over the real score range
   const rad = eff => R * (0.14 + 0.82 * Math.min(1, Math.max(0, (hi - eff) / (hi - lo))));
   const SECT = ["germany", "abroad", "europe", "global"], rad2 = a => a * Math.PI / 180;
   const pt = (r, deg) => [cx + r * Math.sin(rad2(deg)), cy - r * Math.cos(rad2(deg))];   // 0deg = top, clockwise
@@ -259,7 +260,7 @@ function viewLandscape() {
   const cnt = {}, idx = {};
   ev.forEach(e => cnt[e.s.destination] = (cnt[e.s.destination] || 0) + 1);
   const dots = ev.map(e => {
-    const d = e.s.destination, si = Math.max(0, SECT.indexOf(d)), k = idx[d] = (idx[d] || 0) + 1, r = rad(e.eff);
+    const d = e.s.destination, si = Math.max(0, SECT.indexOf(d)), k = idx[d] = (idx[d] || 0) + 1, r = rad(e.raw);
     const ang = si * 90 + 8 + (k - .5) / cnt[d] * 74, [x, y] = pt(r, ang); return { e, si, r, x, y };
   });
   for (let it = 0; it < 60; it++) {
@@ -292,7 +293,7 @@ function viewLandscape() {
   };
   svg.addEventListener("click", ev => { if (ev.target === svg || ev.target.tagName === "path" || ev.target.tagName === "circle" && !ev.target.closest("g")) closeBubble(); });
   const onEsc = ev => { if (ev.key === "Escape") closeBubble(); }; document.addEventListener("keydown", onEsc, { once: false });
-  dots.sort((a, b) => a.e.eff - b.e.eff).forEach(D => {   // best-fit dots are drawn last (on top)
+  dots.sort((a, b) => a.e.raw - b.e.raw).forEach(D => {   // best-fit dots are drawn last (on top)
     const g = mk("g", { tabindex: 0, role: "button", "aria-label": D.e.s.name + ", " + D.e.eff, style: "cursor:pointer;outline:none" });
     g.append(mk("circle", { cx: D.x, cy: D.y, r: dr, fill: DCOL[D.e.s.destination] || "#888", "fill-opacity": .85, stroke: "var(--raised)", "stroke-width": 2 }),
       mk("circle", { cx: D.x, cy: D.y, r: dr + 7, fill: "transparent" }));   // larger invisible hit area for fingers

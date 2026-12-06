@@ -28,10 +28,19 @@ test("grade: hard limit excludes, soft guideline does not", () => {
   assert.equal(SM.evaluate(S({ min_grade: 1.0 }), { ...P, gpa: "" }).ok, true);
   assert.equal(SM.evaluate(S({ min_grade: 1.5 }), { ...P, gpa: "1,7" }).ok, true);
 });
-test("honest wording: very selective programmes are never better than long shot", () => {
-  for (const eff of [0, 50, 100]) assert.ok(["v_long", "v_vlong"].includes(SM.verdictOf(true, eff, 5).key));
+test("honest wording: very selective programmes are never better than long shot / realistic", () => {
+  const ps = [P, { ...P, gpa: "1.0", exp: ["engagement", "leadership", "research", "entrepreneurship"] }];
+  for (const p of ps) {
+    assert.ok(["v_long", "v_vlong"].includes(SM.evaluate(S({ selectivity: 5 }), p).verdict.key));
+    assert.ok(!["v_strong"].includes(SM.evaluate(S({ selectivity: 4 }), p).verdict.key));
+  }
   assert.equal(SM.verdictOf(false, 100, 1).key, "v_no");
   assert.equal(SM.verdictOf(true, 90, 2).key, "v_strong");
+});
+test("ring colour, number and wording agree: higher shown score never gets a worse verdict", () => {
+  const order = { v_long: 0, v_vlong: 0, v_poss: 1, v_real: 2, v_strong: 3 };
+  const ev = data.map(s => SM.evaluate(s, { ...P, gpa: "1.2", exp: ["engagement", "research"] })).filter(e => e.ok).sort((a, b) => a.eff - b.eff);
+  for (let i = 1; i < ev.length; i++) assert.ok(order[ev[i].verdict.key] >= order[ev[i - 1].verdict.key], ev[i].s.id);
 });
 test("scores stay within 0..100 and monotonic in selectivity", () => {
   for (const s of data) { const e = SM.evaluate(s, P); assert.ok(e.eff >= 0 && e.eff <= 100 && e.fit >= 0 && e.fit <= 100, s.id); }
@@ -57,5 +66,5 @@ test("calibration: an excellent, engaged TUM student sees honest, varied verdict
   const ev = data.map(s => SM.evaluate(s, { ...P, gpa: "1.3", exp: ["engagement", "leadership", "research"] })).filter(e => e.ok);
   const c = {}; ev.forEach(e => c[e.verdict.key] = (c[e.verdict.key] || 0) + 1);
   assert.ok(ev.length > 15); assert.ok((c.v_long || 0) + (c.v_vlong || 0) > 0, "some long shots exist");
-  assert.ok(!ev.some(e => e.comp >= 5 && ["v_strong", "v_real"].includes(e.verdict.key)));
+  assert.ok(!ev.some(e => e.comp >= 5 && ["v_strong", "v_real", "v_poss"].includes(e.verdict.key)));
 });
