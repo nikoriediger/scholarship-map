@@ -1,0 +1,155 @@
+/* UI text in English and German. Programme descriptions (summary, notes) stay in the data language (English) for now. */
+"use strict";
+const I18N = {
+  en: {
+    sub: "Open source. Germany first, plus international. Your profile never leaves your browser.",
+    built: "Data built {d}", lang_btn: "DE", theme_dark: "☾ Dark", theme_light: "☀ Light",
+    tab_matches: "Matches", tab_deadlines: "Deadlines", tab_landscape: "Map", tab_tracker: "My list", tab_profile: "Profile", tab_contribute: "Add",
+    en_only: "Programme descriptions are in English for now.",
+    // options
+    d_germany: "Germany", d_abroad: "Abroad", d_europe: "Europe", d_global: "Global",
+    lvl_bachelor: "Bachelor", lvl_master: "Master", lvl_phd: "PhD",
+    fld_business: "Business / economics", fld_health: "Medicine / health / sport", fld_stem: "STEM / CS", fld_social: "Social sciences", fld_humanities: "Humanities", fld_law: "Law", fld_arts: "Arts / design", fld_other: "Other",
+    nat_de: "German citizen", nat_eu: "EU citizen", nat_noneu: "Non-EU",
+    exp_engagement: "Volunteering / social engagement", exp_entrepreneurship: "Startup / entrepreneurship", exp_research: "Research experience", exp_leadership: "Leadership roles", exp_international: "Time abroad / international", exp_internship: "Internships / work experience", exp_sport: "Sport / music / culture at a high level", exp_need: "Financial need",
+    dst_germany: "Study in Germany", dst_abroad: "Study abroad", dst_europe: "Europe", dst_global: "Global",
+    den_none: "None / prefer not to say", den_catholic: "Catholic", den_protestant: "Protestant", den_jewish: "Jewish", den_muslim: "Muslim", den_other: "Other",
+    uni_tum: "TU Munich (TUM)", uni_bavaria: "Other university in Bavaria", uni_germany: "University elsewhere in Germany", uni_none: "Not enrolled in Germany",
+    inc_unknown: "Don't know / prefer not to say", inc_low: "Low (BAföG-eligible)", inc_medium: "Medium", inc_high: "High",
+    eng_a2: "A2", eng_b1: "B1", eng_b2: "B2", eng_c1: "C1", eng_c2: "C2 / native",
+    // profile
+    p_level: "Degree you are applying for", p_sem: "Current semester", p_field: "Field", p_gpa: "Average grade (German scale, 1.0 = best)", p_gpa_ph: "e.g. 1.7",
+    p_nat: "Citizenship", p_eng: "English level", p_dest: "Where do you want to study?", p_exp: "Experience and background",
+    p_more: "Optional: sharper matching", p_more_hint: "Many German programmes depend on these. Used only for matching, stored only in this browser.",
+    p_uni: "Your university", p_age: "Age", p_age_ph: "optional", p_denom: "Religious affiliation (some foundations require it)", p_income: "Parents' income",
+    p_firstgen: "First-generation student (neither parent attended university)", p_voc: "Completed vocational training plus work experience",
+    p_stored: "Stored only in this browser (localStorage). Nothing is sent anywhere.", p_export: "Export profile", p_import: "Import profile", p_clear: "Clear", p_clear_q: "Clear your profile?", p_bad: "Not a valid profile file", p_go: "See my matches →",
+    // filters
+    f_search: "Search programmes…", f_all: "All destinations", f_sort: "Sort", s_fit: "Best fit", s_deadline: "Deadline soonest", s_name: "Name",
+    f_open: "Hide passed deadlines", f_elig: "Hide not eligible", f_ver: "Verified only", f_saved: "Saved only", f_count: "{n} of {m} programmes",
+    tip_grade: "Tip: add your average grade in the Profile tab for sharper ratings.",
+    // verdicts + odds
+    v_strong: "Strong fit", v_real: "Realistic", v_poss: "Possible", v_long: "Long shot", v_vlong: "Very long shot", v_no: "Not eligible",
+    odds1: "Mostly paperwork: if you qualify, you usually get it.", odds2: "Good odds if you apply carefully.", odds3: "Realistic with a solid application.", odds4: "Competitive: many strong applicants are rejected.", odds5: "Highly competitive: even excellent applicants usually get rejected.",
+    // card
+    selectivity: "selectivity {n}/5", verified: "✓ verified {d}", unverified: "unverified, check the site",
+    dl_deadline: "Deadline {d} ({n} days)", dl_last: "Last deadline {d} passed", dl_see: "Deadline: see note",
+    save: "☆ Save", saved: "★ Saved", start_app: "✦ Start my application", report: "Report outdated or wrong", rating_off: "Rating seems off?",
+    // why
+    w_level_ok: "Level fits", w_level_no: "Not offered for {level}", w_nat_no: "Nationality requirement: {req}",
+    w_field_any: "Open to all fields", w_field_ok: "Your field is a target", w_field_no: "Targets {fields}",
+    w_denom_ok: "Matches the required affiliation", w_denom_no: "Requires affiliation: {list}", w_firstgen_ok: "For first-generation students: that's you", w_firstgen_no: "Only for first-generation students",
+    w_voc_ok: "Needs vocational background: that's you", w_voc_no: "Needs completed vocational training plus work experience", w_maxsem_no: "Only up to semester {n}",
+    w_bavaria_ok: "Studying in Bavaria fits", w_bavaria_no: "Only for students at Bavarian universities", w_tum_ok: "Run through TUM: that's you", w_tum_no: "Only for TUM students", w_tum_note: "Dates shown are TUM's; your university sets its own",
+    w_grade_need: "Needs grade ≤ {g} (add yours)", w_grade_clear: "Grade {a} is clearly within ≤ {g}", w_grade_meet: "Grade {a} meets ≤ {g}", w_grade_slight: "Grade {a} slightly above ≤ {g}",
+    w_grade_soft: "Grade {a} is above the usual ≤ {g} (informal, not a hard rule)", w_grade_no: "Grade {a} above ≤ {g}",
+    w_sem: "Usually from semester {n}", w_age_over: "Usual age limit is {n}", w_val_hit: "Matches what they value: {v}", w_val_miss: "Values {vals}, not in your profile",
+    w_need_ok: "Need-based and you qualify", w_need_no: "Need-based", w_lang: "Needs good English", w_dest_ok: "Matches where you want to study", w_dest_no: "Destination: {d}",
+    // start here
+    sh_title: "Be realistic, then start anyway.", sh_text: "Most scholarship applications are rejected, even good ones, and that is normal. A few applications where you genuinely fit beat many long shots. Start with these:",
+    sh_deadline: "deadline in {n} days", sh_nodl: "no fixed deadline",
+    // deadlines tab
+    dl_cal: "Add these deadlines to my calendar (.ics)", dl_sub: "Subscribe to all verified deadlines (calendar feed)", dl_none: "No dated upcoming deadlines yet for programmes you are eligible for. Dates are added as they are verified.", dl_rolling: "Rolling, unknown or passed deadlines (eligible)",
+    // landscape
+    ls_x: "Selectivity (5 = very hard to get)", ls_y: "Your fit", ls_tip: "Tap a dot for details. Blue = Germany, orange = abroad, purple = Europe, green = global.", ls_note: "Top-left is the sweet spot: good fit, lower selectivity. Top-right is worth a strong application.",
+    // tracker
+    tr_title: "My applications", tr_empty: "Nothing saved yet. Tap ☆ Save on a programme to track it here: status, notes and a calendar reminder.", tr_cal: "Calendar for my deadlines (.ics, with reminders)", tr_remove: "Remove", tr_note: "Notes…", tr_cal1: "Add to calendar", tr_summary: "{n} on my list",
+    st_saved: "Saved", st_planning: "Planning", st_applying: "Applying", st_submitted: "Submitted", st_won: "Got it 🎉", st_rejected: "Rejected",
+    // contribute
+    c_title: "Add or fix a scholarship", c_intro: "Fill in what you know from the official page. This builds a ready file for the project. You can send it as a GitHub issue (no account setup beyond a free GitHub login) and a maintainer adds it.",
+    c_name: "Name", c_provider: "Provider", c_url: "Official page (https)", c_dest: "Where you study with it", c_levels: "Levels", c_deadline: "Next deadline (YYYY-MM-DD, empty if unknown)", c_dnote: "Deadline note", c_amount: "Amount", c_summary: "Summary (1 to 2 factual sentences)",
+    c_yaml: "Generated file", c_copy: "Copy", c_copied: "Copied ✓", c_issue: "Send as GitHub issue", c_need: "Name, provider and an https URL are required.",
+    // helper
+    h_title: "Application Helper", h_close: "Close", h_copychat: "Copy chat", h_hello: "Hi, I'm your Application Helper for {name}. I use your profile and the official criteria to draft with you. Pick a starting point below or just write to me.",
+    h_ph: "Ask anything, or tell me about yourself…", h_send: "Send", h_writing: "Writing…", h_disclaimer: "AI-written drafts can contain mistakes. Check every fact and the official requirements, and make the text your own before you submit.",
+    h_setup: "Start here: connect your own Claude", h_settings: "Settings: Claude, API key, my documents", h_opt1: "Option 1: use your own Claude, no key needed",
+    h_opt1_t: "Opens Claude (claude.ai) with your profile and this programme already filled in, so the chat runs on your own Claude account. The prompt goes only to the Claude you open it in, never through this project.",
+    h_open: "Open in Claude", h_copyprompt: "Copy prompt (for any AI)", h_opt2: "Option 2: chat right here with an API key",
+    h_opt2_t: "Pay-as-you-go on your own Anthropic key, usually a few cents per application. Key, profile and documents stay in this browser; messages go directly to Anthropic, never through this project.", h_getkey: "Get a key",
+    h_key: "API key", h_remember: "Remember on this device (otherwise only until you close the tab)", h_model: "Model", h_savekey: "Save key", h_rmkey: "Remove key",
+    h_docs: "My documents (CV, transcript, notes)", h_docs_ph: "Paste your CV, transcript text or notes here. Stays on this device.", h_loadfile: "Load .txt / .md file",
+    h_nokey: "Add your API key under Settings, or use \"Open in Claude\" there.", h_err: "Couldn't reach Claude: {m}",
+    q1: "Check my fit and gaps", q2: "Checklist and timeline", q3: "Draft motivation letter", q4: "Interview prep",
+    q1p: "Compare my profile and documents with this programme's criteria. Where am I strong, where am I weak, and what should I do before applying?",
+    q2p: "Make a checklist of everything I need to submit and a week-by-week timeline backwards from the deadline. Mark what you are unsure about so I can check the official page.",
+    q3p: "Draft my motivation letter. If you lack facts about me, ask me up to 5 short questions first, then write it.",
+    q4p: "Prepare me for the selection interview: the 8 most likely questions for this programme, and what a strong answer would draw from my background.",
+    ext_end: "Please start by checking my fit and gaps for this programme, then ask me the questions you need to draft my application.", reply_lang: "Reply in English.",
+    footer: "Ratings are a guide, not a promise: always check the official page. Data is community maintained ({gh}); entries marked \"unverified\" have not been checked against the source yet. Fix or add one on the Add tab or with a pull request.",
+    data_load_err: "Could not load scholarship data."
+  },
+  de: {
+    sub: "Open Source. Erst Deutschland, dann international. Dein Profil verlässt nie deinen Browser.",
+    built: "Daten vom {d}", lang_btn: "EN", theme_dark: "☾ Dunkel", theme_light: "☀ Hell",
+    tab_matches: "Treffer", tab_deadlines: "Fristen", tab_landscape: "Karte", tab_tracker: "Meine Liste", tab_profile: "Profil", tab_contribute: "Neu",
+    en_only: "Die Programmbeschreibungen sind vorerst auf Englisch.",
+    d_germany: "Deutschland", d_abroad: "Ausland", d_europe: "Europa", d_global: "Weltweit",
+    lvl_bachelor: "Bachelor", lvl_master: "Master", lvl_phd: "Promotion",
+    fld_business: "Wirtschaft / BWL", fld_health: "Medizin / Gesundheit / Sport", fld_stem: "MINT / Informatik", fld_social: "Sozialwissenschaften", fld_humanities: "Geisteswissenschaften", fld_law: "Jura", fld_arts: "Kunst / Design", fld_other: "Sonstiges",
+    nat_de: "Deutsche Staatsangehörigkeit", nat_eu: "EU-Bürger:in", nat_noneu: "Nicht-EU",
+    exp_engagement: "Ehrenamt / gesellschaftliches Engagement", exp_entrepreneurship: "Startup / Gründung", exp_research: "Forschungserfahrung", exp_leadership: "Führungsrollen", exp_international: "Auslandserfahrung", exp_internship: "Praktika / Berufserfahrung", exp_sport: "Sport / Musik / Kultur auf hohem Niveau", exp_need: "Finanzieller Bedarf",
+    dst_germany: "Studium in Deutschland", dst_abroad: "Studium im Ausland", dst_europe: "Europa", dst_global: "Weltweit",
+    den_none: "Keine / keine Angabe", den_catholic: "Katholisch", den_protestant: "Evangelisch", den_jewish: "Jüdisch", den_muslim: "Muslimisch", den_other: "Andere",
+    uni_tum: "TU München (TUM)", uni_bavaria: "Andere Uni in Bayern", uni_germany: "Uni in einem anderen Bundesland", uni_none: "Nicht in Deutschland eingeschrieben",
+    inc_unknown: "Weiß nicht / keine Angabe", inc_low: "Niedrig (BAföG-berechtigt)", inc_medium: "Mittel", inc_high: "Hoch",
+    eng_a2: "A2", eng_b1: "B1", eng_b2: "B2", eng_c1: "C1", eng_c2: "C2 / Muttersprache",
+    p_level: "Angestrebter Abschluss", p_sem: "Aktuelles Semester", p_field: "Fachbereich", p_gpa: "Durchschnittsnote (1,0 = beste)", p_gpa_ph: "z. B. 1,7",
+    p_nat: "Staatsangehörigkeit", p_eng: "Englischniveau", p_dest: "Wo möchtest du studieren?", p_exp: "Erfahrung und Hintergrund",
+    p_more: "Optional: genauere Treffer", p_more_hint: "Viele deutsche Programme hängen davon ab. Wird nur fürs Matching genutzt und nur in diesem Browser gespeichert.",
+    p_uni: "Deine Hochschule", p_age: "Alter", p_age_ph: "optional", p_denom: "Konfession (manche Stiftungen verlangen sie)", p_income: "Einkommen der Eltern",
+    p_firstgen: "Erstakademiker:in (kein Elternteil hat studiert)", p_voc: "Abgeschlossene Berufsausbildung plus Berufserfahrung",
+    p_stored: "Nur in diesem Browser gespeichert (localStorage). Es wird nichts verschickt.", p_export: "Profil exportieren", p_import: "Profil importieren", p_clear: "Löschen", p_clear_q: "Profil löschen?", p_bad: "Keine gültige Profildatei", p_go: "Meine Treffer ansehen →",
+    f_search: "Programme suchen…", f_all: "Alle Ziele", f_sort: "Sortieren", s_fit: "Beste Passung", s_deadline: "Nächste Frist", s_name: "Name",
+    f_open: "Abgelaufene Fristen ausblenden", f_elig: "Nicht berechtigt ausblenden", f_ver: "Nur geprüfte", f_saved: "Nur gemerkte", f_count: "{n} von {m} Programmen",
+    tip_grade: "Tipp: Trag im Profil deine Durchschnittsnote ein, dann werden die Bewertungen genauer.",
+    v_strong: "Gute Passung", v_real: "Realistisch", v_poss: "Möglich", v_long: "Außenseiterchance", v_vlong: "Sehr kleine Chance", v_no: "Nicht berechtigt",
+    odds1: "Fast nur Papierkram: wer berechtigt ist, bekommt es meist.", odds2: "Gute Chancen bei sorgfältiger Bewerbung.", odds3: "Realistisch mit einer soliden Bewerbung.", odds4: "Hart umkämpft: viele starke Bewerbungen werden abgelehnt.", odds5: "Extrem umkämpft: selbst sehr gute Bewerbungen werden meist abgelehnt.",
+    selectivity: "Auswahl {n}/5", verified: "✓ geprüft {d}", unverified: "ungeprüft, bitte Website checken",
+    dl_deadline: "Frist {d} (noch {n} Tage)", dl_last: "Letzte Frist {d} ist vorbei", dl_see: "Frist: siehe Hinweis",
+    save: "☆ Merken", saved: "★ Gemerkt", start_app: "✦ Bewerbung starten", report: "Veraltet oder falsch melden", rating_off: "Bewertung unpassend?",
+    w_level_ok: "Abschluss passt", w_level_no: "Nicht für {level}", w_nat_no: "Staatsangehörigkeit: {req}",
+    w_field_any: "Offen für alle Fächer", w_field_ok: "Dein Fach ist Zielgruppe", w_field_no: "Richtet sich an {fields}",
+    w_denom_ok: "Passt zur geforderten Konfession", w_denom_no: "Verlangt Konfession: {list}", w_firstgen_ok: "Für Erstakademiker:innen: das bist du", w_firstgen_no: "Nur für Erstakademiker:innen",
+    w_voc_ok: "Braucht Berufsausbildung: das passt", w_voc_no: "Braucht abgeschlossene Berufsausbildung plus Berufserfahrung", w_maxsem_no: "Nur bis Semester {n}",
+    w_bavaria_ok: "Studium in Bayern passt", w_bavaria_no: "Nur für Studierende bayerischer Hochschulen", w_tum_ok: "Läuft über die TUM: passt", w_tum_no: "Nur für TUM-Studierende", w_tum_note: "Gezeigte Termine sind die der TUM; deine Hochschule legt eigene fest",
+    w_grade_need: "Braucht Note ≤ {g} (trag deine ein)", w_grade_clear: "Note {a} liegt klar unter ≤ {g}", w_grade_meet: "Note {a} erfüllt ≤ {g}", w_grade_slight: "Note {a} knapp über ≤ {g}",
+    w_grade_soft: "Note {a} liegt über dem üblichen ≤ {g} (informell, keine harte Regel)", w_grade_no: "Note {a} über ≤ {g}",
+    w_sem: "Meist ab Semester {n}", w_age_over: "Übliche Altersgrenze: {n}", w_val_hit: "Passt zu dem, was sie wertschätzen: {v}", w_val_miss: "Wertschätzt {vals}, steht nicht in deinem Profil",
+    w_need_ok: "Bedarfsabhängig und du erfüllst es", w_need_no: "Bedarfsabhängig", w_lang: "Braucht gutes Englisch", w_dest_ok: "Passt zu deinem Studienziel", w_dest_no: "Ziel: {d}",
+    sh_title: "Realistisch bleiben, trotzdem anfangen.", sh_text: "Die meisten Stipendienbewerbungen werden abgelehnt, auch gute, und das ist normal. Wenige Bewerbungen, bei denen du wirklich passt, schlagen viele Außenseiterchancen. Fang hiermit an:",
+    sh_deadline: "Frist in {n} Tagen", sh_nodl: "keine feste Frist",
+    dl_cal: "Diese Fristen in meinen Kalender (.ics)", dl_sub: "Alle geprüften Fristen abonnieren (Kalender-Feed)", dl_none: "Noch keine datierten Fristen für Programme, für die du berechtigt bist. Termine kommen, sobald sie geprüft sind.", dl_rolling: "Laufend, unbekannt oder abgelaufen (berechtigt)",
+    ls_x: "Auswahl (5 = sehr schwer zu bekommen)", ls_y: "Deine Passung", ls_tip: "Tippe auf einen Punkt. Blau = Deutschland, orange = Ausland, lila = Europa, grün = weltweit.", ls_note: "Oben links ist der Sweet Spot: gute Passung, geringere Auswahl. Oben rechts lohnt sich eine starke Bewerbung.",
+    tr_title: "Meine Bewerbungen", tr_empty: "Noch nichts gemerkt. Tippe bei einem Programm auf ☆ Merken: Status, Notizen und Kalender-Erinnerung landen hier.", tr_cal: "Kalender für meine Fristen (.ics, mit Erinnerungen)", tr_remove: "Entfernen", tr_note: "Notizen…", tr_cal1: "In den Kalender", tr_summary: "{n} auf meiner Liste",
+    st_saved: "Gemerkt", st_planning: "In Planung", st_applying: "Bewerbe mich", st_submitted: "Abgeschickt", st_won: "Zusage 🎉", st_rejected: "Absage",
+    c_title: "Stipendium ergänzen oder korrigieren", c_intro: "Trag ein, was du von der offiziellen Seite weißt. Daraus entsteht eine fertige Datei fürs Projekt. Du kannst sie als GitHub-Issue schicken (kostenloses GitHub-Konto), ein Maintainer übernimmt sie.",
+    c_name: "Name", c_provider: "Träger", c_url: "Offizielle Seite (https)", c_dest: "Wo man damit studiert", c_levels: "Abschlüsse", c_deadline: "Nächste Frist (JJJJ-MM-TT, leer wenn unbekannt)", c_dnote: "Hinweis zur Frist", c_amount: "Höhe", c_summary: "Kurzbeschreibung (1 bis 2 sachliche Sätze)",
+    c_yaml: "Erzeugte Datei", c_copy: "Kopieren", c_copied: "Kopiert ✓", c_issue: "Als GitHub-Issue senden", c_need: "Name, Träger und eine https-URL sind Pflicht.",
+    h_title: "Bewerbungshelfer", h_close: "Schließen", h_copychat: "Chat kopieren", h_hello: "Hallo, ich bin dein Bewerbungshelfer für {name}. Ich nutze dein Profil und die offiziellen Kriterien, um mit dir zu entwerfen. Wähl unten einen Start oder schreib mir einfach.",
+    h_ph: "Frag etwas oder erzähl mir von dir…", h_send: "Senden", h_writing: "Schreibe…", h_disclaimer: "KI-Entwürfe können Fehler enthalten. Prüf jede Angabe und die offiziellen Anforderungen und mach den Text zu deinem eigenen, bevor du abschickst.",
+    h_setup: "Los geht's: verbinde dein eigenes Claude", h_settings: "Einstellungen: Claude, API-Key, meine Unterlagen", h_opt1: "Option 1: dein eigenes Claude nutzen, ohne Key",
+    h_opt1_t: "Öffnet Claude (claude.ai) mit deinem Profil und diesem Programm schon eingetragen, sodass der Chat auf deinem eigenen Claude-Konto läuft. Der Prompt geht nur an das Claude, in dem du ihn öffnest, nie über dieses Projekt.",
+    h_open: "In Claude öffnen", h_copyprompt: "Prompt kopieren (für jede KI)", h_opt2: "Option 2: direkt hier chatten mit API-Key",
+    h_opt2_t: "Abrechnung nach Verbrauch über deinen eigenen Anthropic-Key, meist wenige Cent pro Bewerbung. Key, Profil und Unterlagen bleiben in diesem Browser; Nachrichten gehen direkt an Anthropic, nie über dieses Projekt.", h_getkey: "Key holen",
+    h_key: "API-Key", h_remember: "Auf diesem Gerät merken (sonst nur bis zum Schließen des Tabs)", h_model: "Modell", h_savekey: "Key speichern", h_rmkey: "Key entfernen",
+    h_docs: "Meine Unterlagen (Lebenslauf, Notenspiegel, Notizen)", h_docs_ph: "Füge hier Lebenslauf, Notenspiegel-Text oder Notizen ein. Bleibt auf diesem Gerät.", h_loadfile: ".txt / .md-Datei laden",
+    h_nokey: "Trag unter Einstellungen deinen API-Key ein oder nutze dort \"In Claude öffnen\".", h_err: "Claude nicht erreichbar: {m}",
+    q1: "Passung und Lücken prüfen", q2: "Checkliste und Zeitplan", q3: "Motivationsschreiben entwerfen", q4: "Interview-Vorbereitung",
+    q1p: "Vergleiche mein Profil und meine Unterlagen mit den Kriterien dieses Programms. Wo bin ich stark, wo schwach, und was sollte ich vor der Bewerbung tun?",
+    q2p: "Erstelle eine Checkliste von allem, was ich einreichen muss, und einen Wochenplan rückwärts ab der Frist. Markiere, wo du unsicher bist, damit ich die offizielle Seite prüfe.",
+    q3p: "Entwirf mein Motivationsschreiben. Fehlen dir Fakten über mich, stell mir zuerst bis zu 5 kurze Fragen und schreib es dann.",
+    q4p: "Bereite mich auf das Auswahlgespräch vor: die 8 wahrscheinlichsten Fragen für dieses Programm und was eine starke Antwort aus meinem Hintergrund schöpfen würde.",
+    ext_end: "Bitte prüfe zuerst meine Passung und Lücken für dieses Programm und stell mir dann die Fragen, die du für meine Bewerbung brauchst.", reply_lang: "Antworte auf Deutsch.",
+    footer: "Bewertungen sind eine Orientierung, kein Versprechen: prüf immer die offizielle Seite. Die Daten werden gemeinsam gepflegt ({gh}); \"ungeprüft\" heißt, dass der Eintrag noch nicht gegen die Quelle gecheckt wurde. Korrigiere oder ergänze im Tab Neu oder per Pull Request.",
+    data_load_err: "Stipendien-Daten konnten nicht geladen werden."
+  }
+};
+let LANG = "en";
+try { LANG = localStorage.getItem("sm-lang") || ((navigator.language || "en").toLowerCase().startsWith("de") ? "de" : "en"); } catch (e) { }
+function t(k, p) {
+  let s = (I18N[LANG] && I18N[LANG][k]) || I18N.en[k] || k;
+  if (p) for (const [a, b] of Object.entries(p)) s = s.split("{" + a + "}").join(b);
+  return s;
+}
+function setLang(l) { LANG = l; try { localStorage.setItem("sm-lang", l); } catch (e) { } document.documentElement.lang = l; }
+if (typeof module !== "undefined" && module.exports) module.exports = { I18N, t };

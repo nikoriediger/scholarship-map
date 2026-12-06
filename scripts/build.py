@@ -16,6 +16,7 @@ NAT = {"any", "de", "eu", "noneu"}
 FIELDS = {"any", "business", "health", "stem", "social", "humanities", "law", "arts", "other"}
 VALUES = {"engagement", "entrepreneurship", "research", "leadership", "international", "internship", "sport", "need"}
 STATUS = {"verified", "unverified"}
+DENOM = {"catholic", "protestant", "jewish", "muslim"}
 REQUIRED = ["id", "name", "provider", "destination", "levels", "fields", "nationality", "selectivity", "url", "status"]
 
 
@@ -39,6 +40,16 @@ def check(d, fname):
         errs.append(f"values: invalid {sorted(bad)}; allowed {sorted(VALUES)}")
     if not (1 <= d["selectivity"] <= 5):
         errs.append("selectivity must be 1..5")
+    bad = set(d.get("denomination", [])) - DENOM
+    if bad:
+        errs.append(f"denomination: invalid {sorted(bad)}; allowed {sorted(DENOM)}")
+    if d.get("state") not in (None, "bavaria"):
+        errs.append("state must be 'bavaria' (more states: add in scripts/build.py and site/match.js)")
+    if d.get("university") not in (None, "tum"):
+        errs.append("university must be 'tum' (more: add in scripts/build.py and site/match.js)")
+    for k in ("max_age", "max_semester"):
+        if k in d and not isinstance(d[k], int):
+            errs.append(f"{k} must be an integer")
     if d["status"] not in STATUS:
         errs.append(f"status must be one of {sorted(STATUS)}")
     if not str(d["url"]).startswith("https://"):
@@ -53,6 +64,29 @@ def check(d, fname):
     if d["status"] == "verified" and not d.get("last_checked"):
         errs.append("verified entries need last_checked")
     return errs
+
+
+def write_ics(items):
+    """Public calendar feed: only VERIFIED, still-upcoming deadlines (with 7-day and 1-day reminders)."""
+    today = datetime.date.today()
+    esc = lambda t: str(t).replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").replace("\n", "\\n")
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//scholarship-map//EN", "CALSCALE:GREGORIAN",
+           "X-WR-CALNAME:Scholarship Map deadlines (verified)", "REFRESH-INTERVAL;VALUE=DURATION:P1D"]
+    n = 0
+    for s in sorted(items, key=lambda x: x.get("deadline") or ""):
+        if s["status"] != "verified" or not s.get("deadline") or datetime.date.fromisoformat(s["deadline"]) < today:
+            continue
+        d = s["deadline"].replace("-", "")
+        desc = esc(((s.get("deadline_note") or "") + " " + s["url"]).strip())
+        out += ["BEGIN:VEVENT", f"UID:{s['id']}-{d}@scholarship-map", f"DTSTAMP:{stamp}", f"DTSTART;VALUE=DATE:{d}",
+                "SUMMARY:" + esc("Deadline: " + s["name"]), "DESCRIPTION:" + desc]
+        for trig in ("-P7D", "-P1D"):
+            out += ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(s["name"]), f"TRIGGER:{trig}", "END:VALARM"]
+        out.append("END:VEVENT"); n += 1
+    out.append("END:VCALENDAR")
+    (ROOT / "site" / "deadlines.ics").write_text("\r\n".join(out) + "\r\n")
+    print(f"ok: {n} upcoming verified deadlines -> site/deadlines.ics")
 
 
 def main():
@@ -74,6 +108,7 @@ def main():
     OUT.write_text(json.dumps({"generated": datetime.date.today().isoformat(), "scholarships": items},
                               ensure_ascii=False, indent=1))
     print(f"ok: {len(items)} scholarships -> {OUT.relative_to(ROOT)}")
+    write_ics(items)
 
 
 if __name__ == "__main__":

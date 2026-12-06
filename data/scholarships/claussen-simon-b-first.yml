@@ -11,6 +11,8 @@ nationality:
 values:
 - engagement
 - need
+first_gen_only: true
+max_semester: 1
 selectivity: 3
 amount: Monthly support based on living costs plus workshops and coaching
 summary: For first-generation students (neither parent attended university) starting a Bachelor, at most

@@ -15,6 +15,8 @@ grade_soft: true
 values:
 - engagement
 - leadership
+denomination:
+- catholic
 selectivity: 4
 amount: Up to €992/month (BAföG-based) + €300 study-cost allowance
 summary: Catholic affiliation is required (per info sheets). Applicants must show volunteering and strong

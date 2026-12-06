@@ -3,3 +3,4 @@ __pycache__/
 check-report.md
 dist/
 site/data/
+site/deadlines.ics

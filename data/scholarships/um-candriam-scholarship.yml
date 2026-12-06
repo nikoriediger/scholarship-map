@@ -14,6 +14,7 @@ values:
 - international
 need_based: true
 lang_req: en
+first_gen_only: true
 selectivity: 3
 amount: '2026-27 cycle: tuition, study materials and about €975/month living; amounts change yearly'
 summary: For FIRST-GENERATION students from EU/EEA (neither parent attended university) starting a full-time

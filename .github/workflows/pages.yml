@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "30 6 * * 1"   # weekly rebuild so 'days left' and the calendar feed stay fresh
 permissions:
   contents: read
   pages: write

@@ -14,17 +14,16 @@
   <div class="orb" aria-hidden="true"></div>
   <div class="hgrow"><h1>Scholarship Map</h1>
   <div class="sub" id="sub">Open source. Germany first, plus international. Your profile never leaves your browser.</div></div>
+  <button id="langBtn" class="btn small" type="button" aria-label="Language / Sprache"></button>
   <button id="themeBtn" class="btn small" type="button" aria-label="Switch light or dark mode"></button>
 </header>
 <main>
   <nav id="tabs"></nav>
   <div id="view"></div>
-  <footer class="hint">
-    Ratings are a guide, not a promise: always check the official page. Data is community maintained
-    (<a href="https://github.com/nikoriediger/scholarship-map">GitHub</a>); entries marked "unverified" have not been
-    checked against the source yet. Fix or add one with a pull request.
-  </footer>
+  <footer class="hint" id="foot"></footer>
 </main>
+<script src="i18n.js"></script>
+<script src="match.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

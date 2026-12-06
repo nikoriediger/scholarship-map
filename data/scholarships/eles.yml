@@ -14,6 +14,8 @@ values:
 - leadership
 - need
 need_based: true
+denomination:
+- jewish
 selectivity: 4
 amount: €300/month study-cost allowance + up to €855 BAföG-based support, plus insurance surcharges; not
   repaid

@@ -22,3 +22,10 @@ One YAML file per scholarship in `data/scholarships/<id>.yml`. `scripts/build.py
 | `deadline_note` | no | e.g. "Annual round in autumn" or "Set by your university" |
 | `status` | yes | `verified` (a human checked the official page) or `unverified` |
 | `last_checked` | when verified | `YYYY-MM-DD` |
+| `denomination` | no | List of required affiliations, e.g. `[catholic]` (`catholic`, `protestant`, `jewish`, `muslim`, `other`) |
+| `first_gen_only` | no | `true` if only for first-generation students |
+| `vocational_only` | no | `true` if only for people with vocational training plus work experience |
+| `max_semester` | no | Only applicable up to this semester |
+| `max_age` | no | Usual age limit (lowers the score, never excludes) |
+| `state` | no | `bavaria` if only for students at Bavarian universities |
+| `university` | no | `tum` if run through TUM; add `university_only: true` if only TUM students can apply, otherwise it is only a note |

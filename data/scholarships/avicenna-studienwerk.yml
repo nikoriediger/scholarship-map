@@ -14,6 +14,8 @@ values:
 - leadership
 - need
 need_based: true
+denomination:
+- muslim
 selectivity: 4
 amount: Up to €855/month BAföG-based + €300 study-cost allowance, plus insurance surcharges
 summary: For talented, socially engaged MUSLIM students (non-Muslims with a clear Islam-dialogue focus

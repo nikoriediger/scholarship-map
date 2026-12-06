@@ -12,6 +12,8 @@ nationality:
 values:
 - need
 need_based: true
+university: tum
+university_only: true
 selectivity: 2
 amount: One-time €100 to €500 for books and learning materials
 summary: TUM fund for Bachelor/Master students with at least two semesters at TUM, outstanding performance

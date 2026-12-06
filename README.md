@@ -20,6 +20,15 @@ Every scholarship card has a **Start my application** button that opens a chat w
 
 The helper is told to use only facts you give it, never to invent achievements, and to point you to the official page.
 
+## Features
+- Ratings with explanations, honest odds wording and a "start here" shortlist; English and German interface.
+- Optional eligibility questions (university, age, first-generation, parents' income, denomination, vocational background).
+- Search, sort and filters; **My list** tracker with status, notes and calendar reminders (kept only in your browser).
+- Deadlines tab with a downloadable `.ics` and a subscribable calendar feed of all verified deadlines (`deadlines.ics`).
+- "Report outdated" links and an **Add** tab that builds a ready YAML file and a prefilled GitHub issue.
+- Weekly source check (`.github/workflows/check-sources.yml`): add the repository secret `ANTHROPIC_API_KEY` to let it propose deadline updates as a pull request; without it, it only reports changed or broken pages.
+- Tests: `python -m unittest discover -s tests` and `node --test tests/match.test.js` (run in CI).
+
 ## Run locally
 
 ```bash
