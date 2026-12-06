@@ -1,0 +1,23 @@
+id: princeton-need-based-aid-international
+name: Princeton undergraduate financial aid (international students)
+provider: Princeton University
+destination: abroad
+levels:
+- bachelor
+fields:
+- any
+nationality:
+- any
+values:
+- need
+need_based: true
+lang_req: en
+selectivity: 5
+amount: Grants covering the gap between cost of attendance and family contribution
+summary: Need-blind admission for international applicants and full demonstrated need met with grants,
+  not loans. No merit or athletic scholarships.
+url: https://admission.princeton.edu/apply/international-students
+deadline: null
+deadline_note: Page links to a separate dates and deadlines page
+status: verified
+last_checked: '2026-12-06'

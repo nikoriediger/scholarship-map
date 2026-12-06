@@ -1,0 +1,25 @@
+id: frankfurt-school-klaus-peter-mueller-scholarship
+name: Klaus-Peter Mueller Scholarship (Frankfurt School)
+provider: Frankfurt School of Finance & Management
+destination: germany
+levels:
+- master
+fields:
+- business
+- stem
+nationality:
+- de
+values:
+- need
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Not stated on page
+summary: Scholarship for MSc applicants (Finance, Management, Real Estate, AI & Data Science, FinTech)
+  who are German citizens or hold a German Abitur; financial need is a factor.
+url: https://www.frankfurt-school.de/en/students-alumni/financing
+deadline: null
+deadline_note: Final application 31 May, admission letter by 15 June, notification by 1 July; page gives
+  no year
+status: unverified
+last_checked: null

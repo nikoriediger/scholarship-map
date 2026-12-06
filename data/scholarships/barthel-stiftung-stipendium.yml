@@ -1,0 +1,26 @@
+id: barthel-stiftung-stipendium
+name: Barthel Stiftung Stipendium
+provider: Barthel Stiftung
+destination: germany
+levels:
+- bachelor
+- master
+fields:
+- stem
+- other
+nationality:
+- any
+values:
+- engagement
+- need
+need_based: false
+selectivity: 3
+amount: 550 EUR per month for the standard period of study
+summary: Aimed at students without an academic family background or with financial need; engineering (e.g.
+  paper/packaging technology) and students notable for life path or engagement in any field. Mainly bachelor;
+  master only in exceptional cases.
+url: https://www.barthel-stiftung.com/bildung/stipendien/
+deadline: null
+deadline_note: Applications due 1 June each year (year not stated)
+status: unverified
+last_checked: null

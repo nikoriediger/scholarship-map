@@ -35,7 +35,7 @@ const I18N = {
     odds1: "Mostly paperwork: if you qualify, you usually get it.", odds2: "Good odds if you apply carefully.", odds3: "Realistic with a solid application.", odds4: "Competitive: many strong applicants are rejected.", odds5: "Highly competitive: even excellent applicants usually get rejected.",
     // card
     selectivity: "selectivity {n}/5", verified: "✓ verified {d}", unverified: "unverified, check the site",
-    dl_deadline: "Deadline {d} ({n} days)", dl_last: "Last deadline {d} passed", dl_see: "Deadline: see note",
+    dl_deadline: "Deadline {d} ({n} days)", dl_last: "Last deadline {d} passed", dl_today: "Deadline {d}: closes TODAY", dl_see: "No confirmed date",
     save: "☆ Save", saved: "★ Saved", start_app: "✦ Start my application", report: "Report outdated or wrong", rating_off: "Rating seems off?",
     // why
     w_level_ok: "Level fits", w_level_no: "Not offered for {level}", w_nat_no: "Nationality requirement: {req}",
@@ -109,7 +109,7 @@ const I18N = {
     v_strong: "Gute Passung", v_real: "Realistisch", v_poss: "Möglich", v_long: "Außenseiterchance", v_vlong: "Sehr kleine Chance", v_no: "Nicht berechtigt",
     odds1: "Fast nur Papierkram: wer berechtigt ist, bekommt es meist.", odds2: "Gute Chancen bei sorgfältiger Bewerbung.", odds3: "Realistisch mit einer soliden Bewerbung.", odds4: "Hart umkämpft: viele starke Bewerbungen werden abgelehnt.", odds5: "Extrem umkämpft: selbst sehr gute Bewerbungen werden meist abgelehnt.",
     selectivity: "Auswahl {n}/5", verified: "✓ geprüft {d}", unverified: "ungeprüft, bitte Website checken",
-    dl_deadline: "Frist {d} (noch {n} Tage)", dl_last: "Letzte Frist {d} ist vorbei", dl_see: "Frist: siehe Hinweis",
+    dl_deadline: "Frist {d} (noch {n} Tage)", dl_last: "Letzte Frist {d} ist vorbei", dl_today: "Frist {d}: endet HEUTE", dl_see: "Kein bestätigtes Datum",
     save: "☆ Merken", saved: "★ Gemerkt", start_app: "✦ Bewerbung starten", report: "Veraltet oder falsch melden", rating_off: "Bewertung unpassend?",
     w_level_ok: "Abschluss passt", w_level_no: "Nicht für {level}", w_nat_no: "Staatsangehörigkeit: {req}",
     w_field_any: "Offen für alle Fächer", w_field_ok: "Dein Fach ist Zielgruppe", w_field_no: "Richtet sich an {fields}",

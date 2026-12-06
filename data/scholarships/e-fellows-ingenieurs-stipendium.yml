@@ -1,0 +1,26 @@
+id: e-fellows-ingenieurs-stipendium
+name: Ingenieurs-Stipendium
+provider: e-fellows.net
+destination: germany
+levels:
+- bachelor
+- master
+- phd
+fields:
+- stem
+- business
+nationality:
+- any
+values:
+- internship
+need_based: false
+selectivity: 2
+amount: 600 EUR plus 6 months mentoring
+summary: Online programme for students and doctoral candidates in (business) engineering in any semester;
+  grades often not decisive. Includes a professional mentor and company insight.
+url: https://www.e-fellows.net/stipendien-datenbank/ingenieurs-stipendium
+deadline: null
+deadline_note: Winter round deadline was 15 Nov 2026 (passed); summer round mid-May each year, no exact
+  day
+status: unverified
+last_checked: null

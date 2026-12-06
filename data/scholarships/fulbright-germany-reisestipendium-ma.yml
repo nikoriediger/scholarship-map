@@ -1,0 +1,24 @@
+id: fulbright-germany-reisestipendium-ma
+name: Fulbright Reisestipendium (Bachelor/Master, partner-university exchange)
+provider: German-American Fulbright Commission
+destination: abroad
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- de
+values:
+- international
+need_based: false
+lang_req: en
+selectivity: 3
+amount: 2,000 EUR travel allowance
+summary: Travel grant for German citizens going to a US partner university through an exchange agreement
+  of their German home university. Bachelor students need at least 4 completed semesters.
+url: https://fulbright.de/stipendien/programm/reisestipendium-ma-uni-und-fh
+deadline: '2026-12-08'
+deadline_note: 8 December 2026, 14:00
+status: verified
+last_checked: '2026-12-06'

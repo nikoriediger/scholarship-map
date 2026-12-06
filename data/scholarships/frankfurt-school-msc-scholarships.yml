@@ -1,0 +1,26 @@
+id: frankfurt-school-msc-scholarships
+name: Frankfurt School MSc scholarships (Finance, Management, FinTech, AI, Real Estate)
+provider: Frankfurt School of Finance & Management
+destination: germany
+levels:
+- master
+fields:
+- business
+- stem
+nationality:
+- any
+values:
+- engagement
+- entrepreneurship
+need_based: false
+lang_req: en
+selectivity: 3
+amount: Partial tuition reduction (amount not stated)
+summary: Partial tuition scholarships for pre-experience MSc programmes based on first-degree grade, admission
+  test, admissions performance and personal achievement/need; plus themed awards (sustainable finance,
+  women, real estate). First-come, first-served.
+url: https://www.frankfurt-school.de/en/students-alumni/financing
+deadline: null
+deadline_note: Application by 30 June (themed awards often 31 May); page gives no year
+status: verified
+last_checked: '2026-12-06'

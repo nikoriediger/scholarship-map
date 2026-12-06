@@ -1,0 +1,23 @@
+id: warwick-chancellors-scholarship-phd
+name: Warwick Chancellor's Scholarships (PhD)
+provider: University of Warwick
+destination: abroad
+levels:
+- phd
+fields:
+- any
+nationality:
+- any
+values:
+- research
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Full tuition, UKRI-rate stipend for 3.5 years, 5,000 GBP research training grant
+summary: Fully funded PhD scholarships open to Home and international applicants in any discipline, starting
+  October 2027.
+url: https://warwick.ac.uk/study/scholarships-and-bursaries/scholarships/summaries
+deadline: '2026-12-10'
+deadline_note: Scholarship applications close 10 December 2026
+status: unverified
+last_checked: null

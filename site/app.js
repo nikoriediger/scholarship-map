@@ -118,7 +118,8 @@ function viewProfile() {
 function dlNode(s) {
   const d = daysLeft(s.deadline), parts = [];
   if (s.deadline) {
-    if (d >= 0) parts.push(h("span", { class: d <= 14 ? "urgent" : d <= 45 ? "soon" : "" }, t("dl_deadline", { d: fmtDate(s.deadline), n: d })));
+    if (d === 0) parts.push(h("span", { class: "urgent" }, t("dl_today", { d: fmtDate(s.deadline) })));
+    else if (d > 0) parts.push(h("span", { class: d <= 14 ? "urgent" : d <= 45 ? "soon" : "" }, t("dl_deadline", { d: fmtDate(s.deadline), n: d })));
     else parts.push(h("span", { class: "hint" }, t("dl_last", { d: fmtDate(s.deadline) })));
   } else parts.push(h("span", { class: "hint" }, t("dl_see")));
   if (s.deadline_note) parts.push(h("span", { class: "hint" }, " · " + s.deadline_note));

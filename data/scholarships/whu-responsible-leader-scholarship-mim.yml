@@ -1,0 +1,25 @@
+id: whu-responsible-leader-scholarship-mim
+name: WHU Responsible Leader Scholarship (Master in Management)
+provider: WHU - Otto Beisheim School of Management
+destination: germany
+levels:
+- master
+fields:
+- business
+nationality:
+- any
+values:
+- engagement
+- leadership
+need_based: false
+lang_req: en
+selectivity: 4
+amount: 75% of tuition
+summary: Merit award for outstanding Master in Management candidates with academic excellence, strong
+  admissions performance and community impact commitment. No separate application; all complete applications
+  are considered.
+url: https://www.whu.edu/en/programs/master-of-science-programs/fees-financing/
+deadline: null
+deadline_note: Complete application by 31 January (page does not state the year, appears to be 2027 intake)
+status: unverified
+last_checked: null

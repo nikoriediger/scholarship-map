@@ -1,0 +1,26 @@
+id: whu-msc-scholarships
+name: WHU MSc scholarships (Merit, Excellence, Social Impact, e-fellows, Women, Entrepreneurship)
+provider: WHU - Otto Beisheim School of Management
+destination: germany
+levels:
+- master
+fields:
+- business
+nationality:
+- any
+values:
+- engagement
+- entrepreneurship
+- leadership
+need_based: false
+lang_req: en
+selectivity: 3
+amount: Most cover 25% of tuition; BAFoeG-based reduction 25%; Deutschlandstipendium 300 EUR/month
+summary: Range of programme-specific partial tuition scholarships for WHU MSc programmes (e.g. Social
+  Impact, Women in Management, Future Founders, e-fellows). Max two applications; essay and documents
+  via the WHU application centre.
+url: https://www.whu.edu/en/programs/master-of-science-programs/fees-financing/
+deadline: '2027-03-31'
+deadline_note: Complete programme application by 31 March 2027 to be considered
+status: verified
+last_checked: '2026-12-06'

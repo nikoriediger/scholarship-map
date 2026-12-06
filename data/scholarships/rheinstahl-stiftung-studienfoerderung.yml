@@ -1,0 +1,26 @@
+id: rheinstahl-stiftung-studienfoerderung
+name: Rheinstahl-Stiftung Studienfoerderung
+provider: Rheinstahl-Stiftung (thyssenkrupp)
+destination: global
+levels:
+- bachelor
+- master
+fields:
+- stem
+- business
+nationality:
+- any
+values:
+- internship
+- engagement
+need_based: false
+selectivity: 3
+amount: 'Not stated on official page (third-party listings: 550 EUR per semester)'
+summary: Foundation supports talented students at universities in Germany and abroad, awarded once a year;
+  listings point to engineering, economics and STEM students.
+url: https://www.rheinstahl-stiftung.de/
+deadline: null
+deadline_note: Awarded once a year; third-party listings say 30 September; official page links to separate
+  application page
+status: unverified
+last_checked: null

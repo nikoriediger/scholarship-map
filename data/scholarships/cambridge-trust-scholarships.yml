@@ -1,0 +1,27 @@
+id: cambridge-trust-scholarships
+name: Cambridge Trust scholarships (Undergraduate, Master, PhD)
+provider: Cambridge Trust
+destination: abroad
+levels:
+- bachelor
+- master
+- phd
+fields:
+- any
+nationality:
+- any
+values:
+- research
+- leadership
+need_based: false
+lang_req: en
+selectivity: 5
+amount: Full-cost and part-cost awards
+summary: Funds Home and overseas fee-paying applicants at the University of Cambridge for 2027/28. Some
+  awards merit-only, others have extra criteria or nationality restrictions listed per award.
+url: https://www.cambridgetrust.org/postgraduate-applicants/
+deadline: null
+deadline_note: Deadline set per course in the Cambridge course directory; award period mid-February to
+  end of July
+status: unverified
+last_checked: null

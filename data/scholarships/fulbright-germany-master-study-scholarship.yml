@@ -1,0 +1,27 @@
+id: fulbright-germany-master-study-scholarship
+name: Fulbright Studienstipendium (Master, Uni und HAW)
+provider: German-American Fulbright Commission
+destination: abroad
+levels:
+- master
+fields:
+- any
+nationality:
+- de
+values:
+- international
+- leadership
+- engagement
+need_based: false
+lang_req: en
+selectivity: 5
+amount: 13,800 USD for 4 months or 31,000 USD for 9 months, plus J-1 visa, insurance, seminars
+summary: Funds a one- to two-semester master's-level study stay at a US university for German citizens
+  in the top 20% of their cohort. All disciplines (restrictions for medicine and law); selection by paper
+  round and online interviews.
+url: https://fulbright.de/stipendien/programm/studienstipendium-uni-und-haw
+deadline: null
+deadline_note: Round for stays starting 2027 has passed; call for stays starting 2028 expected spring
+  2027, no date yet
+status: verified
+last_checked: '2026-12-06'

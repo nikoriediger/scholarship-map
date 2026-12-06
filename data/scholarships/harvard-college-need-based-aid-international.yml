@@ -1,0 +1,23 @@
+id: harvard-college-need-based-aid-international
+name: Harvard College financial aid (international students)
+provider: Harvard College
+destination: abroad
+levels:
+- bachelor
+fields:
+- any
+nationality:
+- any
+values:
+- need
+need_based: true
+lang_req: en
+selectivity: 5
+amount: Meets 100% of demonstrated need
+summary: Aid is entirely need-based; international students are eligible for exactly the same aid as US
+  students, and Harvard meets 100 percent of demonstrated financial need for admitted students.
+url: https://college.harvard.edu/financial-aid/how-aid-works
+deadline: null
+deadline_note: No aid deadlines on this page; see International Applicants page
+status: verified
+last_checked: '2026-12-06'
