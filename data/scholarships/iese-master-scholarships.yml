@@ -1,0 +1,28 @@
+id: iese-master-scholarships
+name: IESE Master's Scholarships (MiM / MiF)
+provider: IESE Business School
+destination: europe
+levels:
+- master
+fields:
+- business
+nationality:
+- any
+values:
+- leadership
+- international
+- entrepreneurship
+- engagement
+need_based: false
+lang_req: en
+selectivity: 2
+amount: Varies per award; most amounts not stated (e.g. social entrepreneurship 10-50% of tuition, up
+  to 60% HPLE)
+summary: Mostly merit-based scholarships (Excellence, Diversity, Ambassadors, Women in Management/Finance,
+  Social Impact and others) for admitted Master in Management and Master in Finance candidates; cover
+  letter required.
+url: https://www.iese.edu/en/resources/financial-aid/scholarships
+deadline: null
+deadline_note: Rolling; no general deadline stated, earlier applications favoured
+status: verified
+last_checked: '2026-12-06'

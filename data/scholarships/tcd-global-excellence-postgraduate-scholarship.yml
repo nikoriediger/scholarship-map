@@ -1,0 +1,29 @@
+id: tcd-global-excellence-postgraduate-scholarship
+name: Global Excellence Postgraduate Scholarships
+provider: Trinity College Dublin
+destination: europe
+levels:
+- master
+fields:
+- health
+- social
+- humanities
+- law
+- arts
+- other
+nationality:
+- noneu
+values:
+- engagement
+need_based: false
+lang_req: en
+selectivity: 2
+amount: EUR 2,000-5,000 one-time tuition reduction, depending on region
+summary: Tuition reduction for non-EU fee-status applicants with an offer for a full-time taught master's
+  at Trinity; assessed on academic achievement and potential to contribute to the Trinity community.
+url: https://tcd.ie/study/international/scholarships/postgraduate/gexpg.php
+deadline: null
+deadline_note: 2026/27 round had regional deadlines (1 Apr, 1 May, 15 Jun, 15 Jul 2026), all passed; next
+  round not stated
+status: verified
+last_checked: '2026-12-06'

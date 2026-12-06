@@ -1,0 +1,27 @@
+id: unsw-international-scientia-coursework-scholarship
+name: International Scientia Coursework Scholarship
+provider: UNSW Sydney
+destination: abroad
+levels:
+- master
+fields:
+- any
+nationality:
+- eu
+- noneu
+values:
+- leadership
+- engagement
+- sport
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Full tuition for minimum programme duration, or AUD 20,000 per year toward tuition
+summary: UNSW award for international coursework students based on academic achievement, leadership and
+  extracurricular activity; application required. The same page lists smaller automatic awards (Australia's
+  Global University Award AUD 10,000, International Student Award 20% tuition).
+url: https://www.unsw.edu.au/study/your-future/international-scholarships
+deadline: null
+deadline_note: Closing date not stated on page (see scholarships.unsw.edu.au)
+status: unverified
+last_checked: null

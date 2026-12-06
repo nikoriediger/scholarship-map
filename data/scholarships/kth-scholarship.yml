@@ -1,0 +1,26 @@
+id: kth-scholarship
+name: KTH Scholarship
+provider: KTH Royal Institute of Technology
+destination: europe
+levels:
+- master
+fields:
+- stem
+nationality:
+- noneu
+values:
+- research
+- engagement
+need_based: false
+lang_req: en
+selectivity: 3
+amount: Full tuition for years 1 and 2 (no living costs)
+summary: Covers the tuition fee of a KTH master's for fee-paying students; selected mainly on academic
+  excellence and motivation to contribute to the SDGs. In 2026, 65 of 718 admitted applicants (9%) were
+  nominated.
+url: https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827
+deadline: '2027-01-15'
+deadline_note: Application via universityadmissions.se closes 15 Jan 2027; documents due 1 Feb 2027; results
+  1 Apr 2027
+status: verified
+last_checked: '2026-12-06'

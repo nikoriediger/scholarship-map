@@ -1,0 +1,24 @@
+id: aalto-university-excellence-scholarship
+name: Aalto University Excellence Scholarship
+provider: Aalto University
+destination: europe
+levels:
+- bachelor
+- master
+fields:
+- any
+nationality:
+- noneu
+values:
+- research
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Full tuition fee waiver for normative study time (2 years master's); no living costs
+summary: Merit-based tuition waiver for fee-liable non-EU/EEA students applying to English-taught programmes;
+  decided together with admission; very limited numbers.
+url: https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees
+deadline: null
+deadline_note: Apply during the programme's admission application period; page gives no specific date
+status: verified
+last_checked: '2026-12-06'

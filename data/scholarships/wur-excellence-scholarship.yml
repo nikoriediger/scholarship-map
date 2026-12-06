@@ -1,0 +1,25 @@
+id: wur-excellence-scholarship
+name: WUR Excellence Scholarship (WUR Scholarships)
+provider: Wageningen University & Research
+destination: europe
+levels:
+- master
+fields:
+- stem
+- other
+nationality:
+- noneu
+values:
+- research
+need_based: false
+lang_req: en
+selectivity: 4
+amount: Tuition fee waiver for 24 months (first-year invoice about EUR 16,500 incl. allowances)
+summary: 'Tuition waiver for non-EU/EFTA nationals from listed countries with GPA of 80% or higher admitted
+  to an on-campus MSc; recipients drawn by lottery among selected eligible applicants. Sibling awards:
+  Africa Scholarship Programme, Anne van den Ban Fund, NL Scholarship (EUR 5,000).'
+url: https://www.wur.nl/en/education-programmes/master/practical-information-masters/scholarships/excellence-programme.htm
+deadline: null
+deadline_note: Page states 1 Dec 2026 for September 2027 intake (passed); next date not stated
+status: verified
+last_checked: '2026-12-06'

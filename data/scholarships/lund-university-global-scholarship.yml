@@ -1,0 +1,24 @@
+id: lund-university-global-scholarship
+name: Lund University Global Scholarship
+provider: Lund University
+destination: europe
+levels:
+- master
+fields:
+- any
+nationality:
+- noneu
+values:
+- research
+need_based: false
+lang_req: en
+selectivity: 3
+amount: Part or all of tuition fee (about SEK 26 million in total per year); no living costs
+summary: Merit-based tuition support for non-EU/EEA/Swiss fee-paying applicants to a Lund master's; Lund
+  must be first choice on universityadmissions.se.
+url: https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship
+deadline: null
+deadline_note: Applications usually open early February; 2026 deadline was 16 Feb 2026 and is closed;
+  next date not stated
+status: verified
+last_checked: '2026-12-06'

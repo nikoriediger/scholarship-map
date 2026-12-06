@@ -1,0 +1,25 @@
+id: hec-paris-foundation-excellence-scholarship
+name: HEC Foundation Excellence Scholarship (HEC Paris merit scholarships)
+provider: HEC Paris
+destination: europe
+levels:
+- master
+fields:
+- business
+nationality:
+- any
+values:
+- international
+- leadership
+need_based: false
+lang_req: en
+selectivity: 2
+amount: Tuition reduction of up to EUR 15,000
+summary: Automatic merit tuition reduction for admitted HEC Paris master's candidates with a non-French
+  diploma; selection on academic excellence, application strength, interview and GMAT/GRE/TAGE-MAGE. Several
+  other merit awards (Women's High Potential, Eiffel Excellence, etc.) listed.
+url: https://www.hec.edu/en/hec-paris-scholarships
+deadline: null
+deadline_note: Automatic with admission; no separate application
+status: verified
+last_checked: '2026-12-06'

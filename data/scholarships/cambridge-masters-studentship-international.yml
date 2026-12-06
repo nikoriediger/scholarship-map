@@ -1,0 +1,26 @@
+id: cambridge-masters-studentship-international
+name: Cambridge Masters Studentship (International Fees)
+provider: Cambridge Commonwealth, European & International Trust
+destination: abroad
+levels:
+- master
+fields:
+- any
+nationality:
+- eu
+- noneu
+values:
+- need
+- research
+need_based: false
+lang_req: en
+selectivity: 5
+amount: International tuition fees (about 10 awards); no monetary amount stated
+summary: Covers international fees for a one-year full-time master's (217 courses) for overseas-fee-status
+  applicants; based on academic merit and financial need; not for people who already hold or are about
+  to complete a master's or PhD; part-time MSt excluded.
+url: https://www.student-funding.cam.ac.uk/fund/cambridge-masters-studentship-international-2025
+deadline: null
+deadline_note: Same as the funding deadline of the chosen course; awards made March to July
+status: unverified
+last_checked: null
