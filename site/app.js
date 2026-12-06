@@ -264,17 +264,26 @@ function viewLandscape() {
       ang = Math.min(D.si * 90 + 84, Math.max(D.si * 90 + 6, ang)); [D.x, D.y] = pt(D.r, ang);
     });
   }
-  const panel = h("div", { class: "card mappanel" }, h("div", { class: "hint" }, t("ls_tip")));
-  let selDot = null;
+  const wrap = h("div", { class: "mapwrap" }, svg);
+  let selDot = null, bubble = null;
+  const closeBubble = () => { if (bubble) bubble.remove(); bubble = null; if (selDot) selDot.setAttribute("stroke-width", 2); selDot = null; };
   const show = (D, g) => {
-    if (selDot) selDot.setAttribute("stroke-width", 2); selDot = g.firstChild; selDot.setAttribute("stroke-width", 4);
-    const e = D.e, s = e.s;
-    panel.replaceChildren(h("div", { class: "row" },
-      h("div", { class: "score" }, h("div", { class: "ring t-" + e.verdict.tone, style: "--p:" + e.eff }, h("b", {}, e.eff)), h("div", { class: "vlabel t-" + e.verdict.tone }, t(e.verdict.key))),
-      h("div", { style: "flex:1;min-width:0" }, h("div", { class: "title" }, linkOrText(s)), h("div", { class: "meta" }, [s.provider, s.amount].filter(Boolean).join(" · ")),
-        h("div", { class: "odds" }, t("odds" + e.comp)), dlNode(s),
-        h("div", { class: "btnrow", style: "margin:8px 0 0" }, h("button", { class: "btn pri small", onclick: () => openHelper(s) }, t("start_app")), saveBtn(s)))));
+    closeBubble(); selDot = g.firstChild; selDot.setAttribute("stroke-width", 4);
+    const e = D.e, s = e.s, sc = wrap.clientWidth / W, bw = Math.min(310, wrap.clientWidth - 12);
+    bubble = h("div", { class: "bubble", role: "dialog", "aria-label": s.name },
+      h("button", { class: "bclose", type: "button", "aria-label": t("h_close"), onclick: closeBubble }, "✕"),
+      h("div", { class: "title" }, linkOrText(s)), h("div", { class: "meta" }, [s.provider, s.amount].filter(Boolean).join(" · ")),
+      h("div", { style: "margin:6px 0" }, h("span", { class: "pill t-" + e.verdict.tone }, t(e.verdict.key) + " · " + e.eff), " ", h("span", { class: "tag" }, t("d_" + s.destination))),
+      h("div", { class: "odds" }, t("odds" + e.comp)), dlNode(s),
+      h("div", { class: "btnrow", style: "margin:8px 0 0" }, h("button", { class: "btn pri small", onclick: () => { closeBubble(); openHelper(s); } }, t("start_app")), saveBtn(s)));
+    bubble.style.width = bw + "px";
+    wrap.append(bubble);
+    const left = Math.max(6, Math.min(wrap.clientWidth - bw - 6, D.x * sc - bw / 2)), bh = bubble.offsetHeight, dy = D.y * sc;
+    const top = dy > wrap.clientHeight / 2 ? Math.max(6, dy - bh - 16) : Math.min(wrap.clientHeight - bh - 6, dy + 16);
+    bubble.style.left = left + "px"; bubble.style.top = Math.max(6, top) + "px";
   };
+  svg.addEventListener("click", ev => { if (ev.target === svg || ev.target.tagName === "path" || ev.target.tagName === "circle" && !ev.target.closest("g")) closeBubble(); });
+  const onEsc = ev => { if (ev.key === "Escape") closeBubble(); }; document.addEventListener("keydown", onEsc, { once: false });
   dots.sort((a, b) => a.e.eff - b.e.eff).forEach(D => {   // best-fit dots are drawn last (on top)
     const g = mk("g", { tabindex: 0, role: "button", "aria-label": D.e.s.name + ", " + D.e.eff, style: "cursor:pointer;outline:none" });
     g.append(mk("circle", { cx: D.x, cy: D.y, r: dr, fill: DCOL[D.e.s.destination] || "#888", "fill-opacity": .85, stroke: "var(--raised)", "stroke-width": 2 }),
@@ -284,7 +293,7 @@ function viewLandscape() {
     svg.append(g);
   });
   const legend = h("div", { class: "legend" }, SECT.map(d => h("span", {}, h("i", { style: "background:" + DCOL[d] }), t("d_" + d) + " (" + ev.filter(e => e.s.destination === d).length + ")")));
-  return h("div", {}, h("div", { class: "card" }, h("p", { class: "hint", style: "margin-top:0" }, t("ls_how")), svg, legend), panel);
+  return h("div", {}, h("div", { class: "card" }, h("p", { class: "hint", style: "margin-top:0" }, t("ls_how")), wrap, legend, h("p", { class: "hint", style: "text-align:center;margin:8px 0 0" }, t("ls_tip"))));
 }
 
 /* ---------- my list (tracker) ---------- */
